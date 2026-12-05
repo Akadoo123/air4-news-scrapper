@@ -1,0 +1,2421 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:43:31.020Z",
+  "timezone": "Asia/Bangkok",
+  "status": "degraded",
+  "kpi": {
+    "totalCollected": 1083,
+    "afterDedup": 621,
+    "afterPrefilter": 32,
+    "published": 30,
+    "positive": 4,
+    "neutral": 25,
+    "negative": 1,
+    "highImpact": 1,
+    "competitorAlerts": 0,
+    "evRelated": 9,
+    "international": 2,
+    "oemOpportunities": 2,
+    "b2bOpportunities": 1,
+    "b2cOpportunities": 0,
+    "o1Supporting": 4,
+    "o2Supporting": 1,
+    "socialMentions": 10,
+    "demandSignals": 1
+  },
+  "daily": {
+    "executiveSummaryTh": "วันนี้ระบบคัดกรองข่าวที่เกี่ยวข้องกับ Air4 ได้ 30 ข่าว แบ่งเป็นเชิงบวก 4 ข่าว เป็นกลาง 25 ข่าว และเชิงลบ 1 ข่าว คะแนนผลกระทบสุทธิอยู่ที่ 7.6 ซึ่งจัดอยู่ในระดับบวกต่อธุรกิจ ข่าวเชิงบวกที่สำคัญที่สุดคือ \"อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์\" ข่าวที่ต้องเฝ้าระวังมากที่สุดคือ \"โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์\" ยังไม่พบความเคลื่อนไหวสำคัญของคู่แข่งในวันนี้ หมายเหตุ: บทวิเคราะห์นี้สร้างโดยระบบกฎอัตโนมัติเนื่องจากไม่สามารถเรียกใช้ AI ได้",
+    "overallSentiment": "positive",
+    "netImpactScore": 7.57,
+    "urgencyLevel": "high",
+    "opportunitySignals": [
+      {
+        "title": "อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์",
+        "detail": "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "relatedNewsIds": [
+          "ce0d61199427e31e"
+        ]
+      },
+      {
+        "title": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต - thestandard.co",
+        "detail": "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น",
+        "relatedNewsIds": [
+          "32b9799fb3154c0d"
+        ]
+      },
+      {
+        "title": "เปิดรายละเอียดเบื้องต้น รถเก่าแลกใหม่ ส่วนลด 80,000 บาท สำหรับซื้อ ‘กระบะ-พีพีวี’ ดีเซล B20",
+        "detail": "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น",
+        "relatedNewsIds": [
+          "0618b2878bcc5296"
+        ]
+      }
+    ],
+    "riskSignals": [
+      {
+        "title": "โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์",
+        "detail": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "1838d778977df168"
+        ]
+      }
+    ],
+    "actionsToday": [
+      {
+        "action": "ประเมินผลกระทบจากข่าว: โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์",
+        "owner": "Business Intelligence",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "1838d778977df168"
+        ]
+      }
+    ],
+    "actionsWithin7Days": [
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์",
+        "owner": "B2B Sales & Marketing",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "relatedNewsIds": [
+          "ce0d61199427e31e"
+        ]
+      },
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต - thestandard.co",
+        "owner": "B2B Sales & Marketing",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น",
+        "relatedNewsIds": [
+          "32b9799fb3154c0d"
+        ]
+      }
+    ],
+    "actionsToMonitor": [],
+    "okrAssessment": {
+      "O1": "สัญญาณวันนี้สนับสนุนเป้าหมายรายได้รวม +15% YoY",
+      "O2": "ข่าวที่เกี่ยวกับช่องทางนอก Toyota OEM มี 4 รายการ",
+      "benefitingChannels": [
+        "B2B",
+        "OEM"
+      ],
+      "atRiskChannels": [
+        "OEM"
+      ],
+      "prioritisationNote": "ควรตรวจสอบด้วย AI Analysis เพื่อความแม่นยำ"
+    },
+    "ceoQuestions": [
+      "ข่าววันนี้มีรายการใดที่ควรเปลี่ยนลำดับความสำคัญของแผนการขายหรือไม่",
+      "มีลูกค้ารายใดที่ควรเข้าไปติดต่อทันทีจากสัญญาณที่พบ"
+    ]
+  },
+  "items": [
+    {
+      "title": "อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์",
+      "link": "https://open-meteo.com/",
+      "snippet": "ข้อมูลพยากรณ์: อุณหภูมิที่รู้สึกได้สูงสุดรายเมือง กรุงเทพฯ 40.7°C · นครราชสีมา 39.4°C · หาดใหญ่ 39.3°C · ชลบุรี 38.6°C. ค่าเฉลี่ยถ่วงน้ำหนักตามความหนาแน่นของศูนย์บริการอยู่ที่ 37.4°C จุดสูงสุดอยู่ที่ กรุงเทพฯ 40.7°C. [การตีความของระบบ] อากาศร้อนทำให้ผู้ใช้รถเปิดแอร์หนักและนานขึ้น คอยล์เย็นสะสมความชื้นและสิ่งสกปรกเร็วขึ้น มักตามมาด้วยอาการแอร์ไม่เย็นและกลิ่นอับ ซึ่งเป็นช่วงที่ความต้องการบริการล้างแอร์รถยนต์สูงขึ้นตามฤดูกาล",
+      "publishedAt": "2026-12-05T08:43:17.807Z",
+      "sourceId": "weather-signal",
+      "sourceName": "Open-Meteo (พยากรณ์อากาศ)",
+      "sourceTier": 1,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "signal",
+      "id": "ce0d61199427e31e",
+      "canonicalUrl": "https://open-meteo.com",
+      "contentHash": "945307f0fe613c8b5f7fed95",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 39,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์",
+      "shortSummaryTh": "ข้อมูลพยากรณ์: อุณหภูมิที่รู้สึกได้สูงสุดรายเมือง กรุงเทพฯ 40.7°C · นครราชสีมา 39.4°C · หาดใหญ่ 39.3°C · ชลบุรี 38.6°C. ค่าเฉลี่ยถ่วงน้ำหนักตามความหนาแน่นของศูนย์บริการอยู่ที่ 37.4°C จุดสูงสุดอยู่ที่ กรุงเทพฯ 40.7°C. [การตีความของระบบ] อากาศร้อนทำให้ผู้ใช้รถเปิดแอร์หนักและนานขึ้น คอยล์เย็นสะสมความช…",
+      "classification": "positive",
+      "impactScore": 5,
+      "confidence": 68,
+      "relevanceScore": 100,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [
+        "B2B"
+      ],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "positive"
+      },
+      "positiveImpacts": [
+        "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://open-meteo.com",
+      "titleOriginal": "อากาศร้อน: อุณหภูมิที่รู้สึกได้สูงสุดเฉลี่ย 37.4°C ใน 7 วันข้างหน้า — ปัจจัยหนุนความต้องการล้างแอร์รถยนต์",
+      "originalSnippet": "ข้อมูลพยากรณ์: อุณหภูมิที่รู้สึกได้สูงสุดรายเมือง กรุงเทพฯ 40.7°C · นครราชสีมา 39.4°C · หาดใหญ่ 39.3°C · ชลบุรี 38.6°C. ค่าเฉลี่ยถ่วงน้ำหนักตามความหนาแน่นของศูนย์บริการอยู่ที่ 37.4°C จุดสูงสุดอยู่ที่ กรุงเทพฯ 40.7°C. [การตีความของระบบ] อากาศร้อนทำให้ผู้ใช้รถเปิดแอร์หนักและนานขึ้น คอยล์เย็นสะสมความชื้นและสิ่งสกปรกเร็วขึ้น มักตามมาด้วยอาการแอร์ไม่เย็นและกลิ่นอับ ซึ่งเป็นช่วงที่ความต้องการบริการล้างแอร์รถยนต์สูงขึ้นตามฤดูกาล"
+    },
+    {
+      "title": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต - thestandard.co",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNHk4MW5IeS1obkhHTktZNThVQ0pkeTAtNk42VmNfaE5IbFNaZW1HY0c3ZFF6SmoyWF9ibkFBRTJsN0hWZ09zNC1nZUxYNmUtY1JjU1VpU1VrRlVMWnFCaFJuYVdJMEE?oc=5",
+      "snippet": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต thestandard.co",
+      "publishedAt": "2026-12-03T13:23:14.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "thestandard.co",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "32b9799fb3154c0d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNHk4MW5IeS1obkhHTktZNThVQ0pkeTAtNk42VmNfaE5IbFNaZW1HY0c3ZFF6SmoyWF9ibkFBRTJsN0hWZ09zNC1nZUxYNmUtY1JjU1VpU1VrRlVMWnFCaFJuYVdJMEE",
+      "contentHash": "7f6b2913d806291a8db3dad9",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 20,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota",
+        "Isuzu"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต - thestandard.co",
+      "shortSummaryTh": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต thestandard.co",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 58,
+      "relevanceScore": 74,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNHk4MW5IeS1obkhHTktZNThVQ0pkeTAtNk42VmNfaE5IbFNaZW1HY0c3ZFF6SmoyWF9ibkFBRTJsN0hWZ09zNC1nZUxYNmUtY1JjU1VpU1VrRlVMWnFCaFJuYVdJMEE",
+      "titleOriginal": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต - thestandard.co",
+      "originalSnippet": "ผ่าวิกฤตตลาดปิกอัพไทยกำลังซื้อหด-สินเชื่อตึง โตโยต้า-อีซูซุ ฝากความหวัง ‘รถเก่าแลกปิกอัพใหม่’ กู้ยอดขาย ปลุกฐานผลิต thestandard.co"
+    },
+    {
+      "title": "เปิดรายละเอียดเบื้องต้น รถเก่าแลกใหม่ ส่วนลด 80,000 บาท สำหรับซื้อ ‘กระบะ-พีพีวี’ ดีเซล B20",
+      "link": "https://autolifethailand.tv/trade-in-program-from-goverment-to-buy-pickup-ppv-diesel-b20/",
+      "snippet": "การเปิดตัวโครงการ รถเก่าแลกรถใหม่ จะมีการแถลงข่าวอย่างเป็นทางการในวันที่ 4 ธันวาคม 2569 ที่ บริเวณการจัดงาน มหกรรมยานยนต์ ครั้งที่ 43 (Motor Expo 2026) อิมแพค เมืองทองธานี โดย เบื้องต้นจะมีตัวแทนจากหน่วยงานต่าง ๆ ของรัฐบาลเข้าร่วมประชุม อาทิ นายกรัฐมนตรี, รัฐมนตรีว่าการกระทรวงการคลัง, รัฐมนตรีว่าการกระทรวงอุตสาหกรรม, รัฐมนตรีว่าการกระทรวงพลังงาน เข้าร่วมการประชุมในครั้งนี้ และ บริษัทผู้ผลิตรถยนต์ที่เข้าร่วมเบื้องต้นคือ 3 รายหลัก ได้แก่ โตโยต้า (TOYOTA), อีซูซุ (ISUZU) และ มิตซูบิชิ (MITSUBISHI) ก่อนหน้านี้ ‘เอกนิติ นิติทัณฑ์ประภาศ’ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการคลัง ให้สัมภาษณ์ว่…",
+      "publishedAt": "2026-12-03T11:46:35.000Z",
+      "sourceId": "autolifethailand",
+      "sourceName": "AutoLife Thailand",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "0618b2878bcc5296",
+      "canonicalUrl": "https://autolifethailand.tv/trade-in-program-from-goverment-to-buy-pickup-ppv-diesel-b20",
+      "contentHash": "74b361ed95464c31473f71dd",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": true,
+      "isSponsored": false,
+      "prefilterScore": 13,
+      "matchedCategories": [
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota",
+        "Isuzu",
+        "Mitsubishi"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "เปิดรายละเอียดเบื้องต้น รถเก่าแลกใหม่ ส่วนลด 80,000 บาท สำหรับซื้อ ‘กระบะ-พีพีวี’ ดีเซล B20",
+      "shortSummaryTh": "การเปิดตัวโครงการ รถเก่าแลกรถใหม่ จะมีการแถลงข่าวอย่างเป็นทางการในวันที่ 4 ธันวาคม 2569 ที่ บริเวณการจัดงาน มหกรรมยานยนต์ ครั้งที่ 43 (Motor Expo 2026) อิมแพค เมืองทองธานี โดย เบื้องต้นจะมีตัวแทนจากหน่วยงานต่าง ๆ ของรัฐบาลเข้าร่วมประชุม อาทิ นายกรัฐมนตรี, รัฐมนตรีว่าการกระทรวงการคลัง, รัฐมนตรีว่ากา…",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 58,
+      "relevanceScore": 52,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autolifethailand.tv/trade-in-program-from-goverment-to-buy-pickup-ppv-diesel-b20",
+      "titleOriginal": "เปิดรายละเอียดเบื้องต้น รถเก่าแลกใหม่ ส่วนลด 80,000 บาท สำหรับซื้อ ‘กระบะ-พีพีวี’ ดีเซล B20",
+      "originalSnippet": "การเปิดตัวโครงการ รถเก่าแลกรถใหม่ จะมีการแถลงข่าวอย่างเป็นทางการในวันที่ 4 ธันวาคม 2569 ที่ บริเวณการจัดงาน มหกรรมยานยนต์ ครั้งที่ 43 (Motor Expo 2026) อิมแพค เมืองทองธานี โดย เบื้องต้นจะมีตัวแทนจากหน่วยงานต่าง ๆ ของรัฐบาลเข้าร่วมประชุม อาทิ นายกรัฐมนตรี, รัฐมนตรีว่าการกระทรวงการคลัง, รัฐมนตรีว่าการกระทรวงอุตสาหกรรม, รัฐมนตรีว่าการกระทรวงพลังงาน เข้าร่วมการประชุมในครั้งนี้ และ บริษัทผู้ผลิตรถยนต์ที่เข้าร่วมเบื้องต้นคือ 3 รายหลัก ได้แก่ โตโยต้า (TOYOTA), อีซูซุ (ISUZU) และ มิตซูบิชิ (MITSUBISHI) ก่อนหน้านี้ ‘เอกนิติ นิติทัณฑ์ประภาศ’ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการคลัง ให้สัมภาษณ์ว่…"
+    },
+    {
+      "title": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nZFlOLXZaLXhjWXpXcXBCRDB5b25wemZxWm15MHpvQzE4bmZ1LW90VVZ3ZHV0MVRUWWRFN1pLRlRIaHlsWW1tUGF4OGlqckFMWXc?oc=5",
+      "snippet": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250",
+      "publishedAt": "2026-12-04T10:33:11.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "CAR250",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c5c2dad8725719d0",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nZFlOLXZaLXhjWXpXcXBCRDB5b25wemZxWm15MHpvQzE4bmZ1LW90VVZ3ZHV0MVRUWWRFN1pLRlRIaHlsWW1tUGF4OGlqckFMWXc",
+      "contentHash": "17d227f087b49e5650a1a053",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "EV",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "shortSummaryTh": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "EV",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถเก่ามากขึ้น = ความต้องการบำรุงรักษาสูงขึ้น",
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nZFlOLXZaLXhjWXpXcXBCRDB5b25wemZxWm15MHpvQzE4bmZ1LW90VVZ3ZHV0MVRUWWRFN1pLRlRIaHlsWW1tUGF4OGlqckFMWXc",
+      "titleOriginal": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "originalSnippet": "รัฐบาลดัน E20 – B20 เตรียม 3 มาตรการกระตุ้นตลาดรถยนต์ไทย รถเก่าแลกรถใหม่สนับสนุน 80,000 บาท ตั้งเป้าเริ่มปี 2570 - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250"
+    },
+    {
+      "title": "VISBELLA โฟมล้างแอร์รถยนต์ 450ml#ตีตี้รีวิว #VISBELLA #ล้างแอร์รถยนต์ #โฟมล้างแอร์ #แอร์รถมีกลิ่น",
+      "link": "https://www.youtube.com/watch?v=hY-HD_3H7Pw",
+      "snippet": "รีวิว VISBELLA Auto Air Conditioner Cleaner สเปรย์โฟมทำความสะอาดแอร์รถยนต์ ขนาด 450 มิลลิลิตร ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 6 ครั้ง",
+      "publishedAt": "2026-12-02T05:00:35.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · รถใหม่ไทยแลนด์",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "8c81eb624d6576e5",
+      "canonicalUrl": "https://youtube.com/watch?v=hY-HD_3H7Pw",
+      "contentHash": "0b6d64e1aaf073e58308e286",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 29,
+      "matchedCategories": [
+        "AC_CLEANING",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "VISBELLA โฟมล้างแอร์รถยนต์ 450ml#ตีตี้รีวิว #VISBELLA #ล้างแอร์รถยนต์ #โฟมล้างแอร์ #แอร์รถมีกลิ่น",
+      "shortSummaryTh": "รีวิว VISBELLA Auto Air Conditioner Cleaner สเปรย์โฟมทำความสะอาดแอร์รถยนต์ ขนาด 450 มิลลิลิตร ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 6 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 1,
+      "confidence": 46,
+      "relevanceScore": 100,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=hY-HD_3H7Pw",
+      "titleOriginal": "VISBELLA โฟมล้างแอร์รถยนต์ 450ml#ตีตี้รีวิว #VISBELLA #ล้างแอร์รถยนต์ #โฟมล้างแอร์ #แอร์รถมีกลิ่น",
+      "originalSnippet": "รีวิว VISBELLA Auto Air Conditioner Cleaner สเปรย์โฟมทำความสะอาดแอร์รถยนต์ ขนาด 450 มิลลิลิตร ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 6 ครั้ง"
+    },
+    {
+      "title": "เครื่องล้างแอร์รถยนต์อัตโนมัติ ￼k-1premium",
+      "link": "https://www.youtube.com/watch?v=QrDURwPLeEA",
+      "snippet": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 4 ครั้ง",
+      "publishedAt": "2026-12-05T00:55:45.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · เครื่องล้างแอร์รถยนต์ K-1PREMIUM",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "4d045399e6b91f14",
+      "canonicalUrl": "https://youtube.com/watch?v=QrDURwPLeEA",
+      "contentHash": "fa2a19e143a26f4e783befb6",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 25,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "4d045399e6b91f14",
+      "relatedCoverage": [],
+      "titleTh": "เครื่องล้างแอร์รถยนต์อัตโนมัติ ￼k-1premium",
+      "shortSummaryTh": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 4 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 1,
+      "confidence": 41,
+      "relevanceScore": 90,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=QrDURwPLeEA",
+      "titleOriginal": "เครื่องล้างแอร์รถยนต์อัตโนมัติ ￼k-1premium",
+      "originalSnippet": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 4 ครั้ง"
+    },
+    {
+      "title": "#ล้างแอร์รถยนต์ส่องกล้องบริการถึงบ้านเพียง790บาท โทร.094 9420115",
+      "link": "https://www.youtube.com/watch?v=VLqcch62frg",
+      "snippet": "(ช่อง: ล้างแอร์รถยนต์บริการถึงบ้าน) · ยอดวิว 144 ครั้ง",
+      "publishedAt": "2026-12-04T15:12:02.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · ล้างแอร์รถยนต์บริการถึงบ้าน",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "64bd1b03c6a8e4f0",
+      "canonicalUrl": "https://youtube.com/watch?v=VLqcch62frg",
+      "contentHash": "5c7d75cea9ee8abe81c42860",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 25,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "64bd1b03c6a8e4f0",
+      "relatedCoverage": [],
+      "titleTh": "#ล้างแอร์รถยนต์ส่องกล้องบริการถึงบ้านเพียง790บาท โทร.094 9420115",
+      "shortSummaryTh": "(ช่อง: ล้างแอร์รถยนต์บริการถึงบ้าน) · ยอดวิว 144 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 1,
+      "confidence": 41,
+      "relevanceScore": 90,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=VLqcch62frg",
+      "titleOriginal": "#ล้างแอร์รถยนต์ส่องกล้องบริการถึงบ้านเพียง790บาท โทร.094 9420115",
+      "originalSnippet": "(ช่อง: ล้างแอร์รถยนต์บริการถึงบ้าน) · ยอดวิว 144 ครั้ง"
+    },
+    {
+      "title": "🚘 ถึงเวลาดูแลภายในรถ#คาร์แคร์ #ฟอกเบาะรถยนต์ #ซักพรมรถยนต์ #ล้างแอร์รถยนต์ #คาร์แคร์รามอินทรา117",
+      "link": "https://www.youtube.com/watch?v=hMxA4sRB5QM",
+      "snippet": "(ช่อง: FarttarFarty) · ยอดวิว 3 ครั้ง",
+      "publishedAt": "2026-12-03T16:44:14.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · FarttarFarty",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "f83ee3d12eb92bc0",
+      "canonicalUrl": "https://youtube.com/watch?v=hMxA4sRB5QM",
+      "contentHash": "cf19b89d8c55d86d52d5bf19",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 25,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "🚘 ถึงเวลาดูแลภายในรถ#คาร์แคร์ #ฟอกเบาะรถยนต์ #ซักพรมรถยนต์ #ล้างแอร์รถยนต์ #คาร์แคร์รามอินทรา117",
+      "shortSummaryTh": "(ช่อง: FarttarFarty) · ยอดวิว 3 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 1,
+      "confidence": 41,
+      "relevanceScore": 90,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [
+        "B2B"
+      ],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=hMxA4sRB5QM",
+      "titleOriginal": "🚘 ถึงเวลาดูแลภายในรถ#คาร์แคร์ #ฟอกเบาะรถยนต์ #ซักพรมรถยนต์ #ล้างแอร์รถยนต์ #คาร์แคร์รามอินทรา117",
+      "originalSnippet": "(ช่อง: FarttarFarty) · ยอดวิว 3 ครั้ง"
+    },
+    {
+      "title": "โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์",
+      "link": "https://www.autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877",
+      "snippet": "โตโยต้า ชี้ยอดนำเข้ารถสำเร็จรูป (CBU) พุ่งต่อเนื่องแต่สร้างมูลค่าเศรษฐกิจจำกัด ประกอบกับการหดตัวของตลาดกระบะ ถือเป็น 2 ปัจจัยที่น่าห่วง แนะรัฐเร่งแก้เกม ส่งเสริมฐานผลิต EV ในไทยโดยเพิ่มการใช้ชิ้นส่วนในประเทศให้สูงขึ้น โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์มร.โนริอากิ ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "1838d778977df168",
+      "canonicalUrl": "https://autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877",
+      "contentHash": "e5d03bae27f48fe27591ad95",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์",
+      "shortSummaryTh": "โตโยต้า ชี้ยอดนำเข้ารถสำเร็จรูป (CBU) พุ่งต่อเนื่องแต่สร้างมูลค่าเศรษฐกิจจำกัด ประกอบกับการหดตัวของตลาดกระบะ ถือเป็น 2 ปัจจัยที่น่าห่วง แนะรัฐเร่งแก้เกม ส่งเสริมฐานผลิต EV ในไทยโดยเพิ่มการใช้ชิ้นส่วนในประเทศให้สูงขึ้น โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์มร.โนริอากิ ...…",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 45,
+      "relevanceScore": 40,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/toyota-toyota-concerned-over-flood-of-vehicle-imports-and-weak-pickup-demand-153877",
+      "titleOriginal": "โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์",
+      "originalSnippet": "โตโยต้า ชี้ยอดนำเข้ารถสำเร็จรูป (CBU) พุ่งต่อเนื่องแต่สร้างมูลค่าเศรษฐกิจจำกัด ประกอบกับการหดตัวของตลาดกระบะ ถือเป็น 2 ปัจจัยที่น่าห่วง แนะรัฐเร่งแก้เกม ส่งเสริมฐานผลิต EV ในไทยโดยเพิ่มการใช้ชิ้นส่วนในประเทศให้สูงขึ้น โตโยต้า กังวลรถนำเข้าทะลัก-กระบะซบเซา ส่งผลกระทบอุตสาหกรรมยานยนต์มร.โนริอากิ ... Read more ..."
+    },
+    {
+      "title": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMilwhBVV95cUxPMmNqM254Yk1TaXg0M3kwUGVRN05kd0lNRG56TDFWS3g3MTVVNGtjVlFQOXY5OUhMUkpwS0dQeVN5MEh4ZkJ2aHZMTXVGOFFseVp5VDdlVzF3N1N0VXZZblVrTlF3Y0pqSmdYLU9MdWdLUnM2WkxwaUlYZmdUZXJpYWV3eUtHOUI3TFk2Z3d6ZWw4YzhSbHRYUW9ZdWNHVTZUVVdLZl9aR0VfVDh2eE4wcFpLZlJQcU1kMmd3aGlqeUlyWl9yNE5wZnNEVWVmaWU2TzIyWTlFNHdEbHVIUTEtVlpOQTRZZzY1NENGOFR2RVlUeWV1Q3pqbU4tSWRMVk5aUExIcnI4cUExNFB0MElzZDM4cDNqaUpwUVhWSFRIajJXWU14MGdWUGlNZVdrUXZCanJFa1lGRDhsc1dqemhHeVljcV9FMlJULWZZOGFFd2d1TFpMVmVmSlJqQ09ONkp1Skp6bVdLYWRIYU5YVkE3OXBNQkF4SGQ4VnNTX1Q2eFRwNVNtNm5aQ3pOMXgxSW11QnQtR3hFVUFkS3pWeFFSVEtfU0xITk4yY2MteTZ4aUFrdDRyd1cxeEpILVhaNXVXdDZkTDUwUjRtc0NCSnZPU3doUzRHMkJPa2V2YzZ5dUV0ZmRUNEJxcEdjN1ZVNG82TUNIRTl6bkJOM29BRlpQempQcFk0R19YM0dNNFlFb2o2RzJvaWFKQ2l5QVRtMEkzeURmc1hTVFB2X1pjY08wQWN2VUc4NkJhVFhSN1EzektUMWVzREpvcHF2UjIwQXhJMHR6RmtSOHMzOTVSOFRrY1FuQmQ5anQ5RFU4NkVqTk04ZTFnaG5sVGJubk9TLVJOdk5aTEVDanl2ZVBZTHZLVTBadlhHSmhOWGdBYjFZTVBYNkNZdmRCLS1RRkpsblJ3WkRxVDlBd2wxSHFVVkY5cUotVEd3SUJLUml3Nk41b1M4NmxLaUN1TDdPOVpKdWVYNlV6ZzA2bENlWkhQRHUzUU9DYldicmtvLWg0WWJTenFYOFN5a2ZxVnpFeU5qMDNfTEwwM29YNktTZlJNbV9kUEFYaVJZMWdHTDRfZlhDeUVUd2Q1OEQxTkhVeS1yYWlrdGtDSnVkMUNGS2syWk12TkIxN2pXZ3l2MDNfOGtpaFpGWHhuQlE2dVZoODQwLXZ2OWhkZXJzNWg2UUtjNGhpYlBldDdHRjFWUkpnclZBWExfeGRZR05nZnFfSmpyVUVBM1NIN0JTN2h2VkR0cWxsRmRBeVF2eHZlckZPZ0pZb1J2RllEcmVBRk9RQUtLZ3M5ajc5NlRoTXV2YnMtSWpkMEpZb1gtLVNtbTE5WHN2OVZ1QkgxVlVYeXJpa2hPeDVNWEJuTExjYjZfS0ZOcElYU3gydFFNZ3M?oc=5",
+      "snippet": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ Facebook",
+      "publishedAt": "2026-12-04T12:03:20.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Facebook",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "0f1530a71cc6fbf6",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMilwhBVV95cUxPMmNqM254Yk1TaXg0M3kwUGVRN05kd0lNRG56TDFWS3g3MTVVNGtjVlFQOXY5OUhMUkpwS0dQeVN5MEh4ZkJ2aHZMTXVGOFFseVp5VDdlVzF3N1N0VXZZblVrTlF3Y0pqSmdYLU9MdWdLUnM2WkxwaUlYZmdUZXJpYWV3eUtHOUI3TFk2Z3d6ZWw4YzhSbHRYUW9ZdWNHVTZUVVdLZl9aR0VfVDh2eE4wcFpLZlJQcU1kMmd3aGlqeUlyWl9yNE5wZnNEVWVmaWU2TzIyWTlFNHdEbHVIUTEtVlpOQTRZZzY1NENGOFR2RVlUeWV1Q3pqbU4tSWRMVk5aUExIcnI4cUExNFB0MElzZDM4cDNqaUpwUVhWSFRIajJXWU14MGdWUGlNZVdrUXZCanJFa1lGRDhsc1dqemhHeVljcV9FMlJULWZZOGFFd2d1TFpMVmVmSlJqQ09ONkp1Skp6bVdLYWRIYU5YVkE3OXBNQkF4SGQ4VnNTX1Q2eFRwNVNtNm5aQ3pOMXgxSW11QnQtR3hFVUFkS3pWeFFSVEtfU0xITk4yY2MteTZ4aUFrdDRyd1cxeEpILVhaNXVXdDZkTDUwUjRtc0NCSnZPU3doUzRHMkJPa2V2YzZ5dUV0ZmRUNEJxcEdjN1ZVNG82TUNIRTl6bkJOM29BRlpQempQcFk0R19YM0dNNFlFb2o2RzJvaWFKQ2l5QVRtMEkzeURmc1hTVFB2X1pjY08wQWN2VUc4NkJhVFhSN1EzektUMWVzREpvcHF2UjIwQXhJMHR6RmtSOHMzOTVSOFRrY1FuQmQ5anQ5RFU4NkVqTk04ZTFnaG5sVGJubk9TLVJOdk5aTEVDanl2ZVBZTHZLVTBadlhHSmhOWGdBYjFZTVBYNkNZdmRCLS1RRkpsblJ3WkRxVDlBd2wxSHFVVkY5cUotVEd3SUJLUml3Nk41b1M4NmxLaUN1TDdPOVpKdWVYNlV6ZzA2bENlWkhQRHUzUU9DYldicmtvLWg0WWJTenFYOFN5a2ZxVnpFeU5qMDNfTEwwM29YNktTZlJNbV9kUEFYaVJZMWdHTDRfZlhDeUVUd2Q1OEQxTkhVeS1yYWlrdGtDSnVkMUNGS2syWk12TkIxN2pXZ3l2MDNfOGtpaFpGWHhuQlE2dVZoODQwLXZ2OWhkZXJzNWg2UUtjNGhpYlBldDdHRjFWUkpnclZBWExfeGRZR05nZnFfSmpyVUVBM1NIN0JTN2h2VkR0cWxsRmRBeVF2eHZlckZPZ0pZb1J2RllEcmVBRk9RQUtLZ3M5ajc5NlRoTXV2YnMtSWpkMEpZb1gtLVNtbTE5WHN2OVZ1QkgxVlVYeXJpa2hPeDVNWEJuTExjYjZfS0ZOcElYU3gydFFNZ3M",
+      "contentHash": "ce801a42936c7f7d737a678b",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ - Facebook",
+      "shortSummaryTh": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ Facebook",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 62,
+      "newsCategory": "AUTO_MARKET",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwhBVV95cUxPMmNqM254Yk1TaXg0M3kwUGVRN05kd0lNRG56TDFWS3g3MTVVNGtjVlFQOXY5OUhMUkpwS0dQeVN5MEh4ZkJ2aHZMTXVGOFFseVp5VDdlVzF3N1N0VXZZblVrTlF3Y0pqSmdYLU9MdWdLUnM2WkxwaUlYZmdUZXJpYWV3eUtHOUI3TFk2Z3d6ZWw4YzhSbHRYUW9ZdWNHVTZUVVdLZl9aR0VfVDh2eE4wcFpLZlJQcU1kMmd3aGlqeUlyWl9yNE5wZnNEVWVmaWU2TzIyWTlFNHdEbHVIUTEtVlpOQTRZZzY1NENGOFR2RVlUeWV1Q3pqbU4tSWRMVk5aUExIcnI4cUExNFB0MElzZDM4cDNqaUpwUVhWSFRIajJXWU14MGdWUGlNZVdrUXZCanJFa1lGRDhsc1dqemhHeVljcV9FMlJULWZZOGFFd2d1TFpMVmVmSlJqQ09ONkp1Skp6bVdLYWRIYU5YVkE3OXBNQkF4SGQ4VnNTX1Q2eFRwNVNtNm5aQ3pOMXgxSW11QnQtR3hFVUFkS3pWeFFSVEtfU0xITk4yY2MteTZ4aUFrdDRyd1cxeEpILVhaNXVXdDZkTDUwUjRtc0NCSnZPU3doUzRHMkJPa2V2YzZ5dUV0ZmRUNEJxcEdjN1ZVNG82TUNIRTl6bkJOM29BRlpQempQcFk0R19YM0dNNFlFb2o2RzJvaWFKQ2l5QVRtMEkzeURmc1hTVFB2X1pjY08wQWN2VUc4NkJhVFhSN1EzektUMWVzREpvcHF2UjIwQXhJMHR6RmtSOHMzOTVSOFRrY1FuQmQ5anQ5RFU4NkVqTk04ZTFnaG5sVGJubk9TLVJOdk5aTEVDanl2ZVBZTHZLVTBadlhHSmhOWGdBYjFZTVBYNkNZdmRCLS1RRkpsblJ3WkRxVDlBd2wxSHFVVkY5cUotVEd3SUJLUml3Nk41b1M4NmxLaUN1TDdPOVpKdWVYNlV6ZzA2bENlWkhQRHUzUU9DYldicmtvLWg0WWJTenFYOFN5a2ZxVnpFeU5qMDNfTEwwM29YNktTZlJNbV9kUEFYaVJZMWdHTDRfZlhDeUVUd2Q1OEQxTkhVeS1yYWlrdGtDSnVkMUNGS2syWk12TkIxN2pXZ3l2MDNfOGtpaFpGWHhuQlE2dVZoODQwLXZ2OWhkZXJzNWg2UUtjNGhpYlBldDdHRjFWUkpnclZBWExfeGRZR05nZnFfSmpyVUVBM1NIN0JTN2h2VkR0cWxsRmRBeVF2eHZlckZPZ0pZb1J2RllEcmVBRk9RQUtLZ3M5ajc5NlRoTXV2YnMtSWpkMEpZb1gtLVNtbTE5WHN2OVZ1QkgxVlVYeXJpa2hPeDVNWEJuTExjYjZfS0ZOcElYU3gydFFNZ3M",
+      "titleOriginal": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ - Facebook",
+      "originalSnippet": "THE STANDARD WEALTH. . คนไทยยังอยากได้รถ แต่เข้าถึงสินเชื่อไม่ง่าย เมื่อไฟแนนซ์ไม่ได้อยากยึดรถ แต่อยากได้เงินคืน #สินเชื่อรถยนต์ #ตลาดรถยนต์ #MotorExpo #รถกระบะ Facebook"
+    },
+    {
+      "title": "ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570",
+      "link": "https://www.autospinn.com/2026/12/toyota-hilux-fcev-2026-2027-153854",
+      "snippet": "โตโยต้า เดินหน้าโครงการ Hilux FCEV พร้อมเริ่มไลน์ผลิตเดือนธ.ค. 2570 หลังบีโอไออนุมัติส่งเสริมการลงทุน วางแผนส่งออกเป็นหลัก ย้ำไม่ย้ายฐานการผลิต ยืนยันใช้ประเทศไทยเป็นฐานการผลิตต่อไป ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570มร.โนริอากิ ยามาชิตะ กรรมการผู้จัดการใหญ่ บริษัท ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "ae2410f669876582",
+      "canonicalUrl": "https://autospinn.com/2026/12/toyota-hilux-fcev-2026-2027-153854",
+      "contentHash": "4bc85f735b91797a589de282",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570",
+      "shortSummaryTh": "โตโยต้า เดินหน้าโครงการ Hilux FCEV พร้อมเริ่มไลน์ผลิตเดือนธ.ค. 2570 หลังบีโอไออนุมัติส่งเสริมการลงทุน วางแผนส่งออกเป็นหลัก ย้ำไม่ย้ายฐานการผลิต ยืนยันใช้ประเทศไทยเป็นฐานการผลิตต่อไป ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570มร.โนริอากิ ยามาชิตะ กรรมการผู้จัดการใหญ่ บริษัท…",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 50,
+      "relevanceScore": 59,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/toyota-hilux-fcev-2026-2027-153854",
+      "titleOriginal": "ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570",
+      "originalSnippet": "โตโยต้า เดินหน้าโครงการ Hilux FCEV พร้อมเริ่มไลน์ผลิตเดือนธ.ค. 2570 หลังบีโอไออนุมัติส่งเสริมการลงทุน วางแผนส่งออกเป็นหลัก ย้ำไม่ย้ายฐานการผลิต ยืนยันใช้ประเทศไทยเป็นฐานการผลิตต่อไป ฉีกทุกกฎรถกระบะ! Toyota ประกาศเริ่มไลน์ผลิต Hilux FCEV เดือนธ.ค. 2570มร.โนริอากิ ยามาชิตะ กรรมการผู้จัดการใหญ่ บริษัท ... Read more ..."
+    },
+    {
+      "title": "VISBELLA สเปรย์โฟมทำความสะอาดระบบแอร์ พร้อมสายฉีด#ตีตี้รีวิว #VISBELLA #โฟมทำความสะอาดแอร์",
+      "link": "https://www.youtube.com/watch?v=5fDUz2of0NE",
+      "snippet": "เจาะรายละเอียด VISBELLA Auto Air Conditioner Cleaner ผลิตภัณฑ์ทำความสะอาดระบบแอร์รถยนต์แบบสเปรย์โฟม ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 13 ครั้ง",
+      "publishedAt": "2026-12-04T10:00:28.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · รถใหม่ไทยแลนด์",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "6f210462c499afa5",
+      "canonicalUrl": "https://youtube.com/watch?v=5fDUz2of0NE",
+      "contentHash": "8e1fec3005f54d7649e13257",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AC_CLEANING",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "VISBELLA สเปรย์โฟมทำความสะอาดระบบแอร์ พร้อมสายฉีด#ตีตี้รีวิว #VISBELLA #โฟมทำความสะอาดแอร์",
+      "shortSummaryTh": "เจาะรายละเอียด VISBELLA Auto Air Conditioner Cleaner ผลิตภัณฑ์ทำความสะอาดระบบแอร์รถยนต์แบบสเปรย์โฟม ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 13 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 59,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=5fDUz2of0NE",
+      "titleOriginal": "VISBELLA สเปรย์โฟมทำความสะอาดระบบแอร์ พร้อมสายฉีด#ตีตี้รีวิว #VISBELLA #โฟมทำความสะอาดแอร์",
+      "originalSnippet": "เจาะรายละเอียด VISBELLA Auto Air Conditioner Cleaner ผลิตภัณฑ์ทำความสะอาดระบบแอร์รถยนต์แบบสเปรย์โฟม ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 13 ครั้ง"
+    },
+    {
+      "title": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ - thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cS1STDlneVpkVllJNXdjZkp1aG95ZjdKOHRUQkVrTTlWcHdMaDlRanlNSkFXOEZpM3ZrUFdrWGlXd0xobDFobTZOWHIxaEU0V3VoQ3h3d0VESnRIcEhYMVp4TWpuejExOFpXeUt6cE1aN1k?oc=5",
+      "snippet": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ thairath.co.th",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "thairath.co.th",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "4e70e17175796b84",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cS1STDlneVpkVllJNXdjZkp1aG95ZjdKOHRUQkVrTTlWcHdMaDlRanlNSkFXOEZpM3ZrUFdrWGlXd0xobDFobTZOWHIxaEU0V3VoQ3h3d0VESnRIcEhYMVp4TWpuejExOFpXeUt6cE1aN1k",
+      "contentHash": "6ab9d3d9a4e6c8160dfcd1d8",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 14,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota",
+        "Isuzu"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ - thairath.co.th",
+      "shortSummaryTh": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ thairath.co.th",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 55,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cS1STDlneVpkVllJNXdjZkp1aG95ZjdKOHRUQkVrTTlWcHdMaDlRanlNSkFXOEZpM3ZrUFdrWGlXd0xobDFobTZOWHIxaEU0V3VoQ3h3d0VESnRIcEhYMVp4TWpuejExOFpXeUt6cE1aN1k",
+      "titleOriginal": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ - thairath.co.th",
+      "originalSnippet": "โตโยต้าจี้รัฐวางเกณฑ์ชิ้นส่วนไทย อีซูซุทุ่ม 3.24 หมื่นล้าน ขอคลายสินเชื่อกู้ตลาดกระบะ thairath.co.th"
+    },
+    {
+      "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
+      "link": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
+      "snippet": "The BMW i3 , Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more…",
+      "publishedAt": "2026-12-04T18:28:02.000Z",
+      "sourceId": "electrek",
+      "sourceName": "Electrek",
+      "sourceTier": 2,
+      "sourceCountry": "GLOBAL",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "d20e62ebb9d7193e",
+      "canonicalUrl": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video",
+      "contentHash": "172216e6505bed9eb4735e3d",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "BYD",
+        "Tesla",
+        "Mercedes-Benz",
+        "BMW"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] 5 long-range EVs, one charge — Which goes the farthest? [Video]",
+      "shortSummaryTh": "The BMW i3 , Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more…",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 49,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "Global"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video",
+      "titleOriginal": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
+      "originalSnippet": "The BMW i3 , Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more…"
+    },
+    {
+      "title": "FORD RAPTOR ถอดด่วน EGR ล้างหัวฉีด เครื่องเงียบกริบ วิ่งดีขึ้นมาก อาการเขกหาย | แง้เจริญการช่าง",
+      "link": "https://www.youtube.com/watch?v=9uYNOJjcIK0",
+      "snippet": "เช็คหน้างานโทรสอบถาม0933245661แง้เจริญการช่าง 32/61 ซ.ติวานนท์-ปากเกร็ด 38/1 ต.บ้านใหม่ อ.ปากเกร็ด จ.นนทบุรี 11120 ... (ช่อง: อู่แง้เจริญการช่าง) · ยอดวิว 4,223 ครั้ง",
+      "publishedAt": "2026-12-04T11:12:58.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · อู่แง้เจริญการช่าง",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "077fc60b0539b30a",
+      "canonicalUrl": "https://youtube.com/watch?v=9uYNOJjcIK0",
+      "contentHash": "78a0416f8003be97069627a6",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 12,
+      "matchedCategories": [
+        "INJECTOR",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Ford"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "FORD RAPTOR ถอดด่วน EGR ล้างหัวฉีด เครื่องเงียบกริบ วิ่งดีขึ้นมาก อาการเขกหาย | แง้เจริญการช่าง",
+      "shortSummaryTh": "เช็คหน้างานโทรสอบถาม0933245661แง้เจริญการช่าง 32/61 ซ.ติวานนท์-ปากเกร็ด 38/1 ต.บ้านใหม่ อ.ปากเกร็ด จ.นนทบุรี 11120 ... (ช่อง: อู่แง้เจริญการช่าง) · ยอดวิว 4,223 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 49,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [
+        "B2B"
+      ],
+      "affectedProducts": [
+        "POWER_FLOW"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=9uYNOJjcIK0",
+      "titleOriginal": "FORD RAPTOR ถอดด่วน EGR ล้างหัวฉีด เครื่องเงียบกริบ วิ่งดีขึ้นมาก อาการเขกหาย | แง้เจริญการช่าง",
+      "originalSnippet": "เช็คหน้างานโทรสอบถาม0933245661แง้เจริญการช่าง 32/61 ซ.ติวานนท์-ปากเกร็ด 38/1 ต.บ้านใหม่ อ.ปากเกร็ด จ.นนทบุรี 11120 ... (ช่อง: อู่แง้เจริญการช่าง) · ยอดวิว 4,223 ครั้ง"
+    },
+    {
+      "title": "ผนัง Isowall สามารถเจาะยึดแอร์ ตัวคอยล์ร้อน ขนาด 24000BTU แขวนผนังได้ไหมคับ",
+      "link": "https://pantip.com/topic/44293882",
+      "snippet": "",
+      "publishedAt": "2026-11-24T12:51:17.000Z",
+      "sourceId": "pantip:เครื่องปรับอากาศ",
+      "sourceName": "Pantip (แท็ก เครื่องปรับอากาศ)",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "80a449d4a070b131",
+      "canonicalUrl": "https://pantip.com/topic/44293882",
+      "contentHash": "17aea5438f6f3807debf2abd",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ผนัง Isowall สามารถเจาะยึดแอร์ ตัวคอยล์ร้อน ขนาด 24000BTU แขวนผนังได้ไหมคับ",
+      "shortSummaryTh": "ผนัง Isowall สามารถเจาะยึดแอร์ ตัวคอยล์ร้อน ขนาด 24000BTU แขวนผนังได้ไหมคับ",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 46,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://pantip.com/topic/44293882",
+      "titleOriginal": "ผนัง Isowall สามารถเจาะยึดแอร์ ตัวคอยล์ร้อน ขนาด 24000BTU แขวนผนังได้ไหมคับ",
+      "originalSnippet": ""
+    },
+    {
+      "title": "แอร์รถยนต์มีกลิ่นเหม็นอับ",
+      "link": "https://pantip.com/topic/44280556",
+      "snippet": "",
+      "publishedAt": "2026-11-08T02:45:58.000Z",
+      "sourceId": "pantip:Isuzu",
+      "sourceName": "Pantip (แท็ก Isuzu)",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "0443a15ac8c1e8c7",
+      "canonicalUrl": "https://pantip.com/topic/44280556",
+      "contentHash": "e50f6103867d86f5df1a7fae",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "แอร์รถยนต์มีกลิ่นเหม็นอับ",
+      "shortSummaryTh": "แอร์รถยนต์มีกลิ่นเหม็นอับ",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 46,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://pantip.com/topic/44280556",
+      "titleOriginal": "แอร์รถยนต์มีกลิ่นเหม็นอับ",
+      "originalSnippet": ""
+    },
+    {
+      "title": "สเปรย์ล้างช่องแอร์รถยนต์",
+      "link": "https://www.youtube.com/watch?v=EX2QOoBordY",
+      "snippet": "(ช่อง: Tiger UBON) · ยอดวิว 1 ครั้ง",
+      "publishedAt": "2026-12-04T13:22:19.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Tiger UBON",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "52675e8dc19d8732",
+      "canonicalUrl": "https://youtube.com/watch?v=EX2QOoBordY",
+      "contentHash": "077ab9acb91ddafb33b0ce46",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "สเปรย์ล้างช่องแอร์รถยนต์",
+      "shortSummaryTh": "(ช่อง: Tiger UBON) · ยอดวิว 1 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 46,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=EX2QOoBordY",
+      "titleOriginal": "สเปรย์ล้างช่องแอร์รถยนต์",
+      "originalSnippet": "(ช่อง: Tiger UBON) · ยอดวิว 1 ครั้ง"
+    },
+    {
+      "title": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5YXlhODV2VTMxSUNJZjZNSERKNUZRS0VtY2NDdVFSdTkyaDJHUkxSTE9fMG9lRHBaRjBLV3BUakktSGxYUVJyMzVzUTRnOEJqX2NWV0x3?oc=5",
+      "snippet": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight LINE TODAY",
+      "publishedAt": "2026-12-05T06:03:28.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "LINE TODAY",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "52eee7e2cbd2a42d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5YXlhODV2VTMxSUNJZjZNSERKNUZRS0VtY2NDdVFSdTkyaDJHUkxSTE9fMG9lRHBaRjBLV3BUakktSGxYUVJyMzVzUTRnOEJqX2NWV0x3",
+      "contentHash": "06dc8a789d0aa4ea69a00146",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Ford"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight - LINE TODAY",
+      "shortSummaryTh": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight LINE TODAY",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5YXlhODV2VTMxSUNJZjZNSERKNUZRS0VtY2NDdVFSdTkyaDJHUkxSTE9fMG9lRHBaRjBLV3BUakktSGxYUVJyMzVzUTRnOEJqX2NWV0x3",
+      "titleOriginal": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight - LINE TODAY",
+      "originalSnippet": "‘ฟอร์ด’ เรียกคืนรถทั่วโลกเกือบ 8 แสนคัน หวั่นไอเสียพิษรั่วเข้าห้องโดยสาร โยงดับ 2 ราย | The Bangkok Insight LINE TODAY"
+    },
+    {
+      "title": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท - ผู้จัดการออนไลน์",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBSXRPWFg0SzNBZDdVdFM5dXNLN1dPZl9TOVB4QmdPbkNkbGtrOEJQYXRLRmxMX21QREJXS2dBeE5TRE5BSWFmMjlYU0dSS0Jvd0Rrc2lrczBVcnUyVlVuQQ?oc=5",
+      "snippet": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท ผู้จัดการออนไลน์",
+      "publishedAt": "2026-12-05T01:01:00.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "ผู้จัดการออนไลน์",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "87a028a52807d1ae",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBSXRPWFg0SzNBZDdVdFM5dXNLN1dPZl9TOVB4QmdPbkNkbGtrOEJQYXRLRmxMX21QREJXS2dBeE5TRE5BSWFmMjlYU0dSS0Jvd0Rrc2lrczBVcnUyVlVuQQ",
+      "contentHash": "0883786caee639a63d6531a7",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "EV",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "a410380eaa957eeb",
+      "relatedCoverage": [],
+      "titleTh": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท - ผู้จัดการออนไลน์",
+      "shortSummaryTh": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท ผู้จัดการออนไลน์",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 43,
+      "newsCategory": "EV",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBSXRPWFg0SzNBZDdVdFM5dXNLN1dPZl9TOVB4QmdPbkNkbGtrOEJQYXRLRmxMX21QREJXS2dBeE5TRE5BSWFmMjlYU0dSS0Jvd0Rrc2lrczBVcnUyVlVuQQ",
+      "titleOriginal": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท - ผู้จัดการออนไลน์",
+      "originalSnippet": "เปิดตัวในไทย! XPENG L05 Long Range Plus รถยนต์ไฟฟ้า 100% ราคาอย่างเป็นทางการ 1,199,000 บาท ผู้จัดการออนไลน์"
+    },
+    {
+      "title": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nbWpIT0UtcDJjT0ZicTU2Mkl6ZUZWQWJKWEt4dEpPQ3h6dHFha2JOUGk4YjdwRDlCYWNuYk9LbEI0TXJLeVV4c2JIY3EwTGxFTmtVYXBKWlhneXVKdUlwbGlYQnFLM204MWpDX0NzRVBEUQ?oc=5",
+      "snippet": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน Vietnam.vn",
+      "publishedAt": "2026-12-04T18:43:33.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "e07f9461895312c3",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nbWpIT0UtcDJjT0ZicTU2Mkl6ZUZWQWJKWEt4dEpPQ3h6dHFha2JOUGk4YjdwRDlCYWNuYk9LbEI0TXJLeVV4c2JIY3EwTGxFTmtVYXBKWlhneXVKdUlwbGlYQnFLM204MWpDX0NzRVBEUQ",
+      "contentHash": "51db66ffb2b3c740cc6fc5ef",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "EV",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน - Vietnam.vn",
+      "shortSummaryTh": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 43,
+      "newsCategory": "EV",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nbWpIT0UtcDJjT0ZicTU2Mkl6ZUZWQWJKWEt4dEpPQ3h6dHFha2JOUGk4YjdwRDlCYWNuYk9LbEI0TXJLeVV4c2JIY3EwTGxFTmtVYXBKWlhneXVKdUlwbGlYQnFLM204MWpDX0NzRVBEUQ",
+      "titleOriginal": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน - Vietnam.vn",
+      "originalSnippet": "รถยนต์ไฟฟ้ามีข้อได้เปรียบในด้านต้นทุนการใช้งาน Vietnam.vn"
+    },
+    {
+      "title": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness - Top Gear Philippines",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGtnWG1aYmgyNEcxdTl0cWxCcC13T3lBbFNzcUlSdTVZUkdzMXdsLUNoTE1OOS0tR0ZCNS1CTzZnbFlxTHltaVQ3b2xCVGlCbXZUVU1BMmcyMHNGY2w1ZkZmX3hNMmtMTWx0ZUk0OVdQUTdwZjRBbEw4czJfZWJkNUFLUnhBa1lCNWNnVWllVmNneEZwSzJn?oc=5",
+      "snippet": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness Top Gear Philippines",
+      "publishedAt": "2026-12-04T08:09:00.000Z",
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Top Gear Philippines",
+      "sourceTier": 2,
+      "sourceCountry": "SG",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "9a656b85d8ad85a7",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGtnWG1aYmgyNEcxdTl0cWxCcC13T3lBbFNzcUlSdTVZUkdzMXdsLUNoTE1OOS0tR0ZCNS1CTzZnbFlxTHltaVQ3b2xCVGlCbXZUVU1BMmcyMHNGY2w1ZkZmX3hNMmtMTWx0ZUk0OVdQUTdwZjRBbEw4czJfZWJkNUFLUnhBa1lCNWNnVWllVmNneEZwSzJn",
+      "contentHash": "b2081b5c0ce530a1d6d76c50",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Kia"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] 2026 Kia Technician Bootcamp enhances brand’s EV service readiness - Top Gear Philippines",
+      "shortSummaryTh": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness Top Gear Philippines",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 43,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "SG"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGtnWG1aYmgyNEcxdTl0cWxCcC13T3lBbFNzcUlSdTVZUkdzMXdsLUNoTE1OOS0tR0ZCNS1CTzZnbFlxTHltaVQ3b2xCVGlCbXZUVU1BMmcyMHNGY2w1ZkZmX3hNMmtMTWx0ZUk0OVdQUTdwZjRBbEw4czJfZWJkNUFLUnhBa1lCNWNnVWllVmNneEZwSzJn",
+      "titleOriginal": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness - Top Gear Philippines",
+      "originalSnippet": "2026 Kia Technician Bootcamp enhances brand’s EV service readiness Top Gear Philippines"
+    },
+    {
+      "title": "BYD จัดเต็ม รถยนต์ไฟฟ้าและปลั๊กอินไฮบริดรวม 39 คัน",
+      "link": "https://www.autospinn.com/2026/12/bydv-153878",
+      "snippet": "บีวายดี และ เรเว่ ออโตโมทีฟ ยกทัพ รถยนต์ไฟฟ้าและปลั๊กอินไฮบริด ไฮไลต์ BYD SEALION 8, BYD Ti7 และ New DENZA D9 Premier ในงานมหกรรมยานยนต์ ครั้งที่ 43พร้อมข้อเสนอสุดพิเศษส่งท้ายปี, ไฮไลต์จาก Netflix และกิจกรรมพิเศษกับ “หลิงหลิง คอง”BYD ไฮไลต์ สำหรับ BYD ภายในงานมอเตอร์เอกโป 2026 • BYD SEALION 7 ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6086a625daaae31c",
+      "canonicalUrl": "https://autospinn.com/2026/12/bydv-153878",
+      "contentHash": "0b3a2f8127dbbc48cce3f32e",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "EV",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "BYD"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "BYD จัดเต็ม รถยนต์ไฟฟ้าและปลั๊กอินไฮบริดรวม 39 คัน",
+      "shortSummaryTh": "บีวายดี และ เรเว่ ออโตโมทีฟ ยกทัพ รถยนต์ไฟฟ้าและปลั๊กอินไฮบริด ไฮไลต์ BYD SEALION 8, BYD Ti7 และ New DENZA D9 Premier ในงานมหกรรมยานยนต์ ครั้งที่ 43พร้อมข้อเสนอสุดพิเศษส่งท้ายปี, ไฮไลต์จาก Netflix และกิจกรรมพิเศษกับ “หลิงหลิง คอง”BYD ไฮไลต์ สำหรับ BYD ภายในงานมอเตอร์เอกโป 2026 • BYD SEALION 7 ... R…",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 45,
+      "relevanceScore": 40,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/bydv-153878",
+      "titleOriginal": "BYD จัดเต็ม รถยนต์ไฟฟ้าและปลั๊กอินไฮบริดรวม 39 คัน",
+      "originalSnippet": "บีวายดี และ เรเว่ ออโตโมทีฟ ยกทัพ รถยนต์ไฟฟ้าและปลั๊กอินไฮบริด ไฮไลต์ BYD SEALION 8, BYD Ti7 และ New DENZA D9 Premier ในงานมหกรรมยานยนต์ ครั้งที่ 43พร้อมข้อเสนอสุดพิเศษส่งท้ายปี, ไฮไลต์จาก Netflix และกิจกรรมพิเศษกับ “หลิงหลิง คอง”BYD ไฮไลต์ สำหรับ BYD ภายในงานมอเตอร์เอกโป 2026 • BYD SEALION 7 ... Read more ..."
+    },
+    {
+      "title": "TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV เสริมทัพในอนาคต",
+      "link": "https://www.autospinn.com/2026/12/toyota-yaris-hatchback-hev-2026-2027-153855",
+      "snippet": "โตโยต้าจ่อเปิดตัว Yaris Hatchback ไฮบริดเอาใจสายประหยัด ลุ้นนำเข้าเอสยูวีไฟฟ้า 100% อย่าง bZ3X มาเติมเต็มพอร์ตยานยนต์พลังงานสะอาด ส่วนรุ่นฮิตอย่าง Land Cruiser FJ ฟอร์มแกร่งกวาดยอดขาย 6 เดือน ในไทยไปได้ถึง 2,800 คัน TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c24737654c34e8ef",
+      "canonicalUrl": "https://autospinn.com/2026/12/toyota-yaris-hatchback-hev-2026-2027-153855",
+      "contentHash": "4f742dd953edd1f5dcddefaa",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV เสริมทัพในอนาคต",
+      "shortSummaryTh": "โตโยต้าจ่อเปิดตัว Yaris Hatchback ไฮบริดเอาใจสายประหยัด ลุ้นนำเข้าเอสยูวีไฟฟ้า 100% อย่าง bZ3X มาเติมเต็มพอร์ตยานยนต์พลังงานสะอาด ส่วนรุ่นฮิตอย่าง Land Cruiser FJ ฟอร์มแกร่งกวาดยอดขาย 6 เดือน ในไทยไปได้ถึง 2,800 คัน TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV ... Read more ...",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 50,
+      "relevanceScore": 40,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/toyota-yaris-hatchback-hev-2026-2027-153855",
+      "titleOriginal": "TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV เสริมทัพในอนาคต",
+      "originalSnippet": "โตโยต้าจ่อเปิดตัว Yaris Hatchback ไฮบริดเอาใจสายประหยัด ลุ้นนำเข้าเอสยูวีไฟฟ้า 100% อย่าง bZ3X มาเติมเต็มพอร์ตยานยนต์พลังงานสะอาด ส่วนรุ่นฮิตอย่าง Land Cruiser FJ ฟอร์มแกร่งกวาดยอดขาย 6 เดือน ในไทยไปได้ถึง 2,800 คัน TOYOTA เดินเกมรุกตลาดอีโคคาร์ วางแผนส่ง Yaris Hatchback HEV ... Read more ..."
+    },
+    {
+      "title": "Wuling MINI EV กับ Lumin Extended Range วิ่งไกลเท่ากัน ต่างที่แบตและระบบขับเคลื่อน เลือกคันไหนดี?",
+      "link": "https://www.autospinn.com/2026/12/compare-wulingminiev-vs-lumin-153806",
+      "snippet": "เทียบฟังก์ชันและโหมดการใช้งานของ Wuling MINI EV PRO vs Deepal Lumin เจาะลึกสไตล์ ฟังก์ชัน และความคุ้มค่า Wuling MINI EV PRO vs Changan Deepal Lumin Extended Rangeการแข่งขันของรถยนต์ไฟฟ้าขนาดเล็กสำหรับใช้งานในเมืองคึกคักขึ้นอีกระดับเมื่อ Wuling MINI EV แบบ 4 ประตู 4 ที่นั่ง ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "99d53b7e99b38df8",
+      "canonicalUrl": "https://autospinn.com/2026/12/compare-wulingminiev-vs-lumin-153806",
+      "contentHash": "9d637629d51b5a0250c9ff90",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "EV",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Changan"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "Wuling MINI EV กับ Lumin Extended Range วิ่งไกลเท่ากัน ต่างที่แบตและระบบขับเคลื่อน เลือกคันไหนดี?",
+      "shortSummaryTh": "เทียบฟังก์ชันและโหมดการใช้งานของ Wuling MINI EV PRO vs Deepal Lumin เจาะลึกสไตล์ ฟังก์ชัน และความคุ้มค่า Wuling MINI EV PRO vs Changan Deepal Lumin Extended Rangeการแข่งขันของรถยนต์ไฟฟ้าขนาดเล็กสำหรับใช้งานในเมืองคึกคักขึ้นอีกระดับเมื่อ Wuling MINI EV แบบ 4 ประตู 4 ที่นั่ง ... Read more ...",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 45,
+      "relevanceScore": 40,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/compare-wulingminiev-vs-lumin-153806",
+      "titleOriginal": "Wuling MINI EV กับ Lumin Extended Range วิ่งไกลเท่ากัน ต่างที่แบตและระบบขับเคลื่อน เลือกคันไหนดี?",
+      "originalSnippet": "เทียบฟังก์ชันและโหมดการใช้งานของ Wuling MINI EV PRO vs Deepal Lumin เจาะลึกสไตล์ ฟังก์ชัน และความคุ้มค่า Wuling MINI EV PRO vs Changan Deepal Lumin Extended Rangeการแข่งขันของรถยนต์ไฟฟ้าขนาดเล็กสำหรับใช้งานในเมืองคึกคักขึ้นอีกระดับเมื่อ Wuling MINI EV แบบ 4 ประตู 4 ที่นั่ง ... Read more ..."
+    },
+    {
+      "title": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0FTZTFNLVYyYWJla0EzUXlQUkl0VTFEX2V4Z0NGZkFvcW1MdU5BVTBRTTRVc2dlQjhGMzBaMkZFb095Z2lad3oxb2w3WXdqWk50c3FaQTd5SzJPVjc1LW1QSHctQS1GQzluSmU1SmM3TnBDckRyc0pWZGE2NmxSbklkR2NJa0F3NUxsbjRXcGR3ZVE?oc=5",
+      "snippet": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ Vietnam.vn",
+      "publishedAt": "2026-12-05T06:11:11.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "340a39f2bb44758e",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0FTZTFNLVYyYWJla0EzUXlQUkl0VTFEX2V4Z0NGZkFvcW1MdU5BVTBRTTRVc2dlQjhGMzBaMkZFb095Z2lad3oxb2w3WXdqWk50c3FaQTd5SzJPVjc1LW1QSHctQS1GQzluSmU1SmM3TnBDckRyc0pWZGE2NmxSbklkR2NJa0F3NUxsbjRXcGR3ZVE",
+      "contentHash": "7ee42df312706ecd72513959",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ - Vietnam.vn",
+      "shortSummaryTh": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 40,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0FTZTFNLVYyYWJla0EzUXlQUkl0VTFEX2V4Z0NGZkFvcW1MdU5BVTBRTTRVc2dlQjhGMzBaMkZFb095Z2lad3oxb2w3WXdqWk50c3FaQTd5SzJPVjc1LW1QSHctQS1GQzluSmU1SmM3TnBDckRyc0pWZGE2NmxSbklkR2NJa0F3NUxsbjRXcGR3ZVE",
+      "titleOriginal": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ - Vietnam.vn",
+      "originalSnippet": "รถยนต์โตโยต้า แลนด์ครุยเซอร์ ไฮบริดมือสอง มีราคาขายสูงกว่ารถใหม่ Vietnam.vn"
+    },
+    {
+      "title": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV - SiamCar",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5teHFVY19TbHJiYm1TUnNwdUxmdUpHMXRkdEo5b3NOOWFuT2IwZHcwN2NIOWZ5dnhIU2lRR1Nka0h0UTdONUp1Vi1vVHhRTUNheEVMTlVVWklFaF9yX1E?oc=5",
+      "snippet": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV SiamCar",
+      "publishedAt": "2026-12-05T04:00:01.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "SiamCar",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6af5461603e6d405",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5teHFVY19TbHJiYm1TUnNwdUxmdUpHMXRkdEo5b3NOOWFuT2IwZHcwN2NIOWZ5dnhIU2lRR1Nka0h0UTdONUp1Vi1vVHhRTUNheEVMTlVVWklFaF9yX1E",
+      "contentHash": "73fe8a95fde6c92d7323458a",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Mitsubishi"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV - SiamCar",
+      "shortSummaryTh": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV SiamCar",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 40,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5teHFVY19TbHJiYm1TUnNwdUxmdUpHMXRkdEo5b3NOOWFuT2IwZHcwN2NIOWZ5dnhIU2lRR1Nka0h0UTdONUp1Vi1vVHhRTUNheEVMTlVVWklFaF9yX1E",
+      "titleOriginal": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV - SiamCar",
+      "originalSnippet": "ก.อุตฯ ทบทวนแผนยูโร 6 ดีเซล สานต่อรถยนต์เก่าแลกรถกระบะใหม่ มิตซูบิชิขอภาษีพิเศษกระบะ HEV SiamCar"
+    },
+    {
+      "title": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUlDSjQxZmV4M19kaGxHSk1nSE5RYjdTZmVlbWFjaDNlYXlaMWVKZm5TY25Wa2hfTFE5QlNvZDFzM0RXajhpMlBxS1JUUDhCcHprOGI3OVptUzR6T3BrZ21hMGxGeWpkMFM4LTdNV2VGb3hYM2pXdE5HTjVRMFhRalQ0M2FJS2RiWGVtTGE0VERkSUZzdEgtcmU4a1RES2tZWDRmRHR0dU4?oc=5",
+      "snippet": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ Vietnam.vn",
+      "publishedAt": "2026-12-04T16:44:36.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6f0a9d9e45a2ce7d",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUlDSjQxZmV4M19kaGxHSk1nSE5RYjdTZmVlbWFjaDNlYXlaMWVKZm5TY25Wa2hfTFE5QlNvZDFzM0RXajhpMlBxS1JUUDhCcHprOGI3OVptUzR6T3BrZ21hMGxGeWpkMFM4LTdNV2VGb3hYM2pXdE5HTjVRMFhRalQ0M2FJS2RiWGVtTGE0VERkSUZzdEgtcmU4a1RES2tZWDRmRHR0dU4",
+      "contentHash": "75cf86a880bff3f3efa74ec3",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ - Vietnam.vn",
+      "shortSummaryTh": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 40,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM",
+        "B2B"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUlDSjQxZmV4M19kaGxHSk1nSE5RYjdTZmVlbWFjaDNlYXlaMWVKZm5TY25Wa2hfTFE5QlNvZDFzM0RXajhpMlBxS1JUUDhCcHprOGI3OVptUzR6T3BrZ21hMGxGeWpkMFM4LTdNV2VGb3hYM2pXdE5HTjVRMFhRalQ0M2FJS2RiWGVtTGE0VERkSUZzdEgtcmU4a1RES2tZWDRmRHR0dU4",
+      "titleOriginal": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ - Vietnam.vn",
+      "originalSnippet": "ลูกค้าฟ้องร้องโตโยต้า แคมรี่ หลังจากต้องนำรถกลับไปที่ศูนย์บริการเพื่อซ่อมแซมเพียง 6 วันหลังจากการซื้อรถ Vietnam.vn"
+    },
+    {
+      "title": "Toyota seeks clear rules for 'Made in Thailand' EV scheme - Bangkok Post",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFN5OV9uMnNRV0ZSTlZkbWhfdmw3cTZUV2pxYzNGV09NOEdiYnV1VWZKdUpmdUxhc1VlVGlrZ3hwdldsU1AzdHhJMVhla1JCT182UlY1YnRGSklEZkRudUZDU0x4Tzk0OC1fbFVZWWFYeThPaVQzZnF0SC1wMG1SODcyRkFYR3pXa1dNQnh1Rzh3M1FRN25ZWU5ocWlVVExCUmRnQUE2R19fZ1IwRWc?oc=5",
+      "snippet": "Toyota seeks clear rules for 'Made in Thailand' EV scheme Bangkok Post",
+      "publishedAt": "2026-12-03T21:23:00.000Z",
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Bangkok Post",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "en",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c98c612263ba5fa7",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFN5OV9uMnNRV0ZSTlZkbWhfdmw3cTZUV2pxYzNGV09NOEdiYnV1VWZKdUpmdUxhc1VlVGlrZ3hwdldsU1AzdHhJMVhla1JCT182UlY1YnRGSklEZkRudUZDU0x4Tzk0OC1fbFVZWWFYeThPaVQzZnF0SC1wMG1SODcyRkFYR3pXa1dNQnh1Rzh3M1FRN25ZWU5ocWlVVExCUmRnQUE2R19fZ1IwRWc",
+      "contentHash": "fc5dd5367e53b8b2ef98e0a3",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "[EN] Toyota seeks clear rules for 'Made in Thailand' EV scheme - Bangkok Post",
+      "shortSummaryTh": "Toyota seeks clear rules for 'Made in Thailand' EV scheme Bangkok Post",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 40,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFN5OV9uMnNRV0ZSTlZkbWhfdmw3cTZUV2pxYzNGV09NOEdiYnV1VWZKdUpmdUxhc1VlVGlrZ3hwdldsU1AzdHhJMVhla1JCT182UlY1YnRGSklEZkRudUZDU0x4Tzk0OC1fbFVZWWFYeThPaVQzZnF0SC1wMG1SODcyRkFYR3pXa1dNQnh1Rzh3M1FRN25ZWU5ocWlVVExCUmRnQUE2R19fZ1IwRWc",
+      "titleOriginal": "Toyota seeks clear rules for 'Made in Thailand' EV scheme - Bangkok Post",
+      "originalSnippet": "Toyota seeks clear rules for 'Made in Thailand' EV scheme Bangkok Post"
+    },
+    {
+      "title": "Ep.494 : Bluetecboostรถบรรทุก 7แสนกิโลเมตร #น้ํายาล้างหัวฉีด #bluetecboost #รถบรรทุก",
+      "link": "https://www.youtube.com/watch?v=vVO-jwPlhxA",
+      "snippet": "สินค้าของ Bluetecboost ของเรา 1.Addtived น้ำมันเชื้อเพลิง (น้ำยาล้างหัวฉีด,หัวเชื้อน้ำมันเชื้อเพลิง) 2.Enging Flush ฟลัชชิ่ง ทำความสะอาด ... (ช่อง: Bluetecboost.Office) · ยอดวิว 494 ครั้ง",
+      "publishedAt": "2026-12-04T01:00:24.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Bluetecboost.Office",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "672c1589ab7187ec",
+      "canonicalUrl": "https://youtube.com/watch?v=vVO-jwPlhxA",
+      "contentHash": "0637b2d014af9e57388d3283",
+      "collectedAt": "2026-12-05T08:43:17.807Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "672c1589ab7187ec",
+      "relatedCoverage": [],
+      "titleTh": "Ep.494 : Bluetecboostรถบรรทุก 7แสนกิโลเมตร #น้ํายาล้างหัวฉีด #bluetecboost #รถบรรทุก",
+      "shortSummaryTh": "สินค้าของ Bluetecboost ของเรา 1.Addtived น้ำมันเชื้อเพลิง (น้ำยาล้างหัวฉีด,หัวเชื้อน้ำมันเชื้อเพลิง) 2.Enging Flush ฟลัชชิ่ง ทำความสะอาด ... (ช่อง: Bluetecboost.Office) · ยอดวิว 494 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW",
+        "TRADING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=vVO-jwPlhxA",
+      "titleOriginal": "Ep.494 : Bluetecboostรถบรรทุก 7แสนกิโลเมตร #น้ํายาล้างหัวฉีด #bluetecboost #รถบรรทุก",
+      "originalSnippet": "สินค้าของ Bluetecboost ของเรา 1.Addtived น้ำมันเชื้อเพลิง (น้ำยาล้างหัวฉีด,หัวเชื้อน้ำมันเชื้อเพลิง) 2.Enging Flush ฟลัชชิ่ง ทำความสะอาด ... (ช่อง: Bluetecboost.Office) · ยอดวิว 494 ครั้ง"
+    }
+  ],
+  "sourceHealth": [
+    {
+      "sourceId": "pcd-air4thai",
+      "sourceName": "กรมควบคุมมลพิษ (คุณภาพอากาศ)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "fetch failed"
+    },
+    {
+      "sourceId": "prachachat",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3625
+    },
+    {
+      "sourceId": "headlightmag",
+      "sourceName": "HeadLightMag",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 5375
+    },
+    {
+      "sourceId": "autolifethailand",
+      "sourceName": "AutoLife Thailand",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 4778
+    },
+    {
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2689
+    },
+    {
+      "sourceId": "khaosod",
+      "sourceName": "ข่าวสด",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2275
+    },
+    {
+      "sourceId": "matichon",
+      "sourceName": "มติชน",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 7654
+    },
+    {
+      "sourceId": "bangkokpost-business",
+      "sourceName": "Bangkok Post — Business",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 5242
+    },
+    {
+      "sourceId": "automotive-news",
+      "sourceName": "Automotive News",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1863
+    },
+    {
+      "sourceId": "tire-business",
+      "sourceName": "Tire Business (Workshop / Aftermarket)",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2308
+    },
+    {
+      "sourceId": "just-auto",
+      "sourceName": "Just Auto",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 2289
+    },
+    {
+      "sourceId": "insideevs",
+      "sourceName": "InsideEVs",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3106
+    },
+    {
+      "sourceId": "electrek",
+      "sourceName": "Electrek",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1949
+    },
+    {
+      "sourceId": "motor1",
+      "sourceName": "Motor1",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3105
+    },
+    {
+      "sourceId": "carscoops",
+      "sourceName": "Carscoops",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3238
+    },
+    {
+      "sourceId": "paultan",
+      "sourceName": "Paul Tan's Automotive News (MY/ASEAN)",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2189
+    },
+    {
+      "sourceId": "vnexpress-intl",
+      "sourceName": "VnExpress International",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 4288
+    },
+    {
+      "sourceId": "nikkei-asia",
+      "sourceName": "Nikkei Asia",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 3103
+    },
+    {
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Google News (th-TH)",
+      "ok": true,
+      "itemCount": 149,
+      "durationMs": 16001
+    },
+    {
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Google News (en-TH)",
+      "ok": true,
+      "itemCount": 102,
+      "durationMs": 16629
+    },
+    {
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Google News (en-SG)",
+      "ok": true,
+      "itemCount": 101,
+      "durationMs": 16768
+    },
+    {
+      "sourceId": "google-news:en-PH",
+      "sourceName": "Google News (en-PH)",
+      "ok": true,
+      "itemCount": 100,
+      "durationMs": 16880
+    },
+    {
+      "sourceId": "google-news:en-US",
+      "sourceName": "Google News (en-US)",
+      "ok": true,
+      "itemCount": 101,
+      "durationMs": 16731
+    },
+    {
+      "sourceId": "pantip",
+      "sourceName": "Pantip (ห้องรถยนต์)",
+      "ok": true,
+      "itemCount": 195,
+      "durationMs": 17728
+    },
+    {
+      "sourceId": "facebook-owned",
+      "sourceName": "Facebook (เพจที่บริษัทดูแล)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า FACEBOOK_PAGE_TOKEN — robots.txt ของ Facebook ห้าม crawl จึงต้องใช้ Graph API เท่านั้น (เข้าถึงได้เฉพาะเพจที่บริษัทดูแล)",
+      "configured": false
+    },
+    {
+      "sourceId": "tiktok",
+      "sourceName": "TikTok (แฮชแท็กที่ติดตาม)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า TIKTOK_ACCESS_TOKEN — เนื้อหา TikTok ถูก render ด้วย JS และ ToS จำกัดการ scrape จึงต้องใช้ Display API เท่านั้น",
+      "configured": false
+    },
+    {
+      "sourceId": "youtube",
+      "sourceName": "YouTube (คำค้นที่ติดตาม)",
+      "ok": true,
+      "itemCount": 34,
+      "durationMs": 6117,
+      "configured": true
+    },
+    {
+      "sourceId": "weather-signal",
+      "sourceName": "Open-Meteo (พยากรณ์อากาศ / คุณภาพอากาศ)",
+      "ok": true,
+      "itemCount": 1,
+      "durationMs": 2890
+    }
+  ],
+  "errors": [
+    "[feed:pcd-air4thai] fetch failed",
+    "[ai:classify:ce0d61199427e31e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNVc7s9HoQsYeYHPKe\"}",
+    "[ai:classify:8c81eb624d6576e5] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNXA8XEwpFd79p46EN\"}",
+    "[ai:classify:4d045399e6b91f14] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNYitS88Lp6RQUDLx2\"}",
+    "[ai:classify:64bd1b03c6a8e4f0] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNaJdxyXTdJN8Pi3Ck\"}",
+    "[ai:classify:f83ee3d12eb92bc0] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNbx78vm9odB5HjCcg\"}",
+    "[ai:classify:0f1530a71cc6fbf6] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNdTtcGJsULzmSh9ij\"}",
+    "[ai:classify:6f210462c499afa5] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNeyvnu21gxaMG72h6\"}",
+    "[ai:classify:d20e62ebb9d7193e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNgXCWVnk9MsoFePPK\"}",
+    "[ai:classify:077fc60b0539b30a] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNhzzZFv9fKZYqu9ET\"}",
+    "[ai:classify:52675e8dc19d8732] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNjTZ43J4Zz5CtuXFK\"}",
+    "[ai:classify:c5c2dad8725719d0] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNkwrCWZB7wPqCGqss\"}",
+    "[ai:classify:52eee7e2cbd2a42d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNnSPhuYUqxroXC4bq\"}",
+    "[ai:classify:87a028a52807d1ae] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNp38jYrJMwhKCaHZN\"}",
+    "[ai:classify:e07f9461895312c3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNqXgTeenD1uZERn5w\"}",
+    "[ai:classify:9a656b85d8ad85a7] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNrxFeJtRbkEZprvCZ\"}",
+    "[ai:classify:6086a625daaae31c] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNtS3zPbEGVyHRJnck\"}",
+    "[ai:classify:1838d778977df168] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNv2oHJqPfuycHXtW8\"}",
+    "[ai:classify:340a39f2bb44758e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNwZZyzoAxQYhNnfRw\"}",
+    "[ai:classify:6af5461603e6d405] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNy95QCieSnFsBHfxv\"}",
+    "[ai:classify:6f0a9d9e45a2ce7d] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHNzgLzvpYrg2DLz8Yr\"}",
+    "[ai:classify:c98c612263ba5fa7] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHP2Dci284DGpYRxASX\"}",
+    "[ai:classify:672c1589ab7187ec] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHP3yXmomiMs7DtsswY\"}",
+    "[ai:daily] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiHP5Z2s6eZEpJhxJhNd\"}"
+  ],
+  "ai": {
+    "enabled": true,
+    "model": "claude-haiku-4-5-20251001",
+    "itemsAnalyzedByAi": 0,
+    "itemsAnalyzedByFallback": 32,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  }
+}
