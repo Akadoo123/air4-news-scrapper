@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T15:09:46.657Z",
+  "updatedAt": "2026-12-15T19:59:39.977Z",
   "timezone": "Asia/Bangkok",
   "days": [
+    {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-15T19:59:39.962Z",
+      "status": "degraded",
+      "total": 32,
+      "positive": 4,
+      "neutral": 26,
+      "negative": 2,
+      "netImpactScore": 4.64,
+      "overallSentiment": "positive",
+      "competitorAlerts": 0
+    },
     {
       "date": "2026-12-14",
       "generatedAt": "2026-12-14T15:09:46.648Z",
@@ -360,18 +372,6 @@
       "negative": 1,
       "netImpactScore": 0.17,
       "overallSentiment": "neutral",
-      "competitorAlerts": 0
-    },
-    {
-      "date": "2026-11-10",
-      "generatedAt": "2026-11-10T07:58:44.170Z",
-      "status": "degraded",
-      "total": 27,
-      "positive": 3,
-      "neutral": 23,
-      "negative": 1,
-      "netImpactScore": 3.15,
-      "overallSentiment": "positive",
       "competitorAlerts": 0
     }
   ]
