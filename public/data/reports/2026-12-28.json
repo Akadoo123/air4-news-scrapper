@@ -1,0 +1,1665 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:41:30.945Z",
+  "timezone": "Asia/Bangkok",
+  "status": "degraded",
+  "kpi": {
+    "totalCollected": 964,
+    "afterDedup": 464,
+    "afterPrefilter": 19,
+    "published": 19,
+    "positive": 4,
+    "neutral": 13,
+    "negative": 2,
+    "highImpact": 3,
+    "competitorAlerts": 0,
+    "evRelated": 3,
+    "international": 0,
+    "oemOpportunities": 0,
+    "b2bOpportunities": 0,
+    "b2cOpportunities": 0,
+    "o1Supporting": 4,
+    "o2Supporting": 0,
+    "socialMentions": 9,
+    "demandSignals": 1
+  },
+  "daily": {
+    "executiveSummaryTh": "วันนี้ระบบคัดกรองข่าวที่เกี่ยวข้องกับ Air4 ได้ 19 ข่าว แบ่งเป็นเชิงบวก 4 ข่าว เป็นกลาง 13 ข่าว และเชิงลบ 2 ข่าว คะแนนผลกระทบสุทธิอยู่ที่ 5.8 ซึ่งจัดอยู่ในระดับบวกต่อธุรกิจ ข่าวเชิงบวกที่สำคัญที่สุดคือ \"ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์\" ข่าวที่ต้องเฝ้าระวังมากที่สุดคือ \"โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn\" ยังไม่พบความเคลื่อนไหวสำคัญของคู่แข่งในวันนี้ หมายเหตุ: บทวิเคราะห์นี้สร้างโดยระบบกฎอัตโนมัติเนื่องจากไม่สามารถเรียกใช้ AI ได้",
+    "overallSentiment": "positive",
+    "netImpactScore": 5.83,
+    "urgencyLevel": "medium",
+    "opportunitySignals": [
+      {
+        "title": "ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์",
+        "detail": "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "relatedNewsIds": [
+          "62b3f0b4a8ca12b3"
+        ]
+      },
+      {
+        "title": "ล้างแอร์รถ EV อุบล กลิ่นอับในรถไฟฟ้า อันตรายกว่าที่คิด #Shorts",
+        "detail": "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "relatedNewsIds": [
+          "907ef5c2434e1440"
+        ]
+      },
+      {
+        "title": "แอร์รถมีกลิ่นอับ? ลองใช้โฟมล้างแอร์ VISBELLA กับรถจริง #ตีตี้รีวิว #Shorts",
+        "detail": "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "relatedNewsIds": [
+          "4a8c6dec2c945786"
+        ]
+      }
+    ],
+    "riskSignals": [
+      {
+        "title": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn",
+        "detail": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "2609881850d3b5dd"
+        ]
+      },
+      {
+        "title": "ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาท",
+        "detail": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "af6acddab708ad60"
+        ]
+      }
+    ],
+    "actionsToday": [
+      {
+        "action": "ประเมินผลกระทบจากข่าว: โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn",
+        "owner": "Business Intelligence",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "2609881850d3b5dd"
+        ]
+      },
+      {
+        "action": "ประเมินผลกระทบจากข่าว: ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาท",
+        "owner": "Business Intelligence",
+        "priority": "high",
+        "deadline": "today",
+        "reason": "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง",
+        "relatedNewsIds": [
+          "af6acddab708ad60"
+        ]
+      }
+    ],
+    "actionsWithin7Days": [
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์",
+        "owner": "B2B Sales & Marketing",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "relatedNewsIds": [
+          "62b3f0b4a8ca12b3"
+        ]
+      },
+      {
+        "action": "ต่อยอดโอกาสจากข่าว: ล้างแอร์รถ EV อุบล กลิ่นอับในรถไฟฟ้า อันตรายกว่าที่คิด #Shorts",
+        "owner": "B2B Sales & Marketing",
+        "priority": "medium",
+        "deadline": "within_7_days",
+        "reason": "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "relatedNewsIds": [
+          "907ef5c2434e1440"
+        ]
+      }
+    ],
+    "actionsToMonitor": [],
+    "okrAssessment": {
+      "O1": "สัญญาณวันนี้สนับสนุนเป้าหมายรายได้รวม +15% YoY",
+      "O2": "ข่าวที่เกี่ยวกับช่องทางนอก Toyota OEM มี 0 รายการ",
+      "benefitingChannels": [],
+      "atRiskChannels": [
+        "OEM"
+      ],
+      "prioritisationNote": "ควรตรวจสอบด้วย AI Analysis เพื่อความแม่นยำ"
+    },
+    "ceoQuestions": [
+      "ข่าววันนี้มีรายการใดที่ควรเปลี่ยนลำดับความสำคัญของแผนการขายหรือไม่",
+      "มีลูกค้ารายใดที่ควรเข้าไปติดต่อทันทีจากสัญญาณที่พบ"
+    ]
+  },
+  "items": [
+    {
+      "title": "ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์",
+      "link": "https://open-meteo.com/en/docs/air-quality-api",
+      "snippet": "ข้อมูลพยากรณ์คุณภาพอากาศ 3 วันข้างหน้า: ค่า PM2.5 สูงสุดเฉลี่ย 41.6 µg/m³ พื้นที่ที่สูงที่สุดคือ ขอนแก่น 52.5 µg/m³. [การตีความของระบบ] ช่วงที่ฝุ่นสูง ผู้ใช้รถให้ความสำคัญกับอากาศในห้องโดยสารมากขึ้น เป็นจังหวะที่เหมาะกับการสื่อสารเรื่องการล้างแอร์รถยนต์และการเปลี่ยนฟิลเตอร์",
+      "publishedAt": "2026-12-28T07:41:21.456Z",
+      "sourceId": "weather-signal",
+      "sourceName": "Open-Meteo (คุณภาพอากาศ)",
+      "sourceTier": 1,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "signal",
+      "id": "62b3f0b4a8ca12b3",
+      "canonicalUrl": "https://open-meteo.com/en/docs/air-quality-api",
+      "contentHash": "cd445e50ef7b183727fc254a",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 44,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์",
+      "shortSummaryTh": "ข้อมูลพยากรณ์คุณภาพอากาศ 3 วันข้างหน้า: ค่า PM2.5 สูงสุดเฉลี่ย 41.6 µg/m³ พื้นที่ที่สูงที่สุดคือ ขอนแก่น 52.5 µg/m³. [การตีความของระบบ] ช่วงที่ฝุ่นสูง ผู้ใช้รถให้ความสำคัญกับอากาศในห้องโดยสารมากขึ้น เป็นจังหวะที่เหมาะกับการสื่อสารเรื่องการล้างแอร์รถยนต์และการเปลี่ยนฟิลเตอร์",
+      "classification": "positive",
+      "impactScore": 5,
+      "confidence": 68,
+      "relevanceScore": 100,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://open-meteo.com/en/docs/air-quality-api",
+      "titleOriginal": "ฝุ่น PM2.5 สูงกว่าเกณฑ์ปกติ: ค่าสูงสุดเฉลี่ย 41.6 µg/m³ — หนุนความต้องการดูแลคุณภาพอากาศในห้องโดยสารรถยนต์",
+      "originalSnippet": "ข้อมูลพยากรณ์คุณภาพอากาศ 3 วันข้างหน้า: ค่า PM2.5 สูงสุดเฉลี่ย 41.6 µg/m³ พื้นที่ที่สูงที่สุดคือ ขอนแก่น 52.5 µg/m³. [การตีความของระบบ] ช่วงที่ฝุ่นสูง ผู้ใช้รถให้ความสำคัญกับอากาศในห้องโดยสารมากขึ้น เป็นจังหวะที่เหมาะกับการสื่อสารเรื่องการล้างแอร์รถยนต์และการเปลี่ยนฟิลเตอร์"
+    },
+    {
+      "title": "ล้างแอร์รถ EV อุบล กลิ่นอับในรถไฟฟ้า อันตรายกว่าที่คิด #Shorts",
+      "link": "https://www.youtube.com/watch?v=cI8SywB5Zws",
+      "snippet": "กำลังมองหาบริการ ล้างแอร์รถ EV อุบล อยู่ใช่ไหม? กลิ่นอับในรถยนต์ไฟฟ้าอาจไม่ใช่แค่เรื่องฝุ่น แต่สะสมเชื้อโรคและส่งผลต่อระบบแอร์ ... (ช่อง: JES EV Service) · ยอดวิว 19 ครั้ง",
+      "publishedAt": "2026-12-27T05:30:32.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · JES EV Service",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "907ef5c2434e1440",
+      "canonicalUrl": "https://youtube.com/watch?v=cI8SywB5Zws",
+      "contentHash": "497697b58fd6e19e0cc20711",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 24,
+      "matchedCategories": [
+        "EV",
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ล้างแอร์รถ EV อุบล กลิ่นอับในรถไฟฟ้า อันตรายกว่าที่คิด #Shorts",
+      "shortSummaryTh": "กำลังมองหาบริการ ล้างแอร์รถ EV อุบล อยู่ใช่ไหม? กลิ่นอับในรถยนต์ไฟฟ้าอาจไม่ใช่แค่เรื่องฝุ่น แต่สะสมเชื้อโรคและส่งผลต่อระบบแอร์ ... (ช่อง: JES EV Service) · ยอดวิว 19 ครั้ง",
+      "classification": "positive",
+      "impactScore": 4,
+      "confidence": 41,
+      "relevanceScore": 86,
+      "newsCategory": "EV",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ประเด็นคุณภาพอากาศหนุนความต้องการล้างแอร์",
+        "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "เกี่ยวข้องกับบริการหลักโดยตรง",
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ",
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=cI8SywB5Zws",
+      "titleOriginal": "ล้างแอร์รถ EV อุบล กลิ่นอับในรถไฟฟ้า อันตรายกว่าที่คิด #Shorts",
+      "originalSnippet": "กำลังมองหาบริการ ล้างแอร์รถ EV อุบล อยู่ใช่ไหม? กลิ่นอับในรถยนต์ไฟฟ้าอาจไม่ใช่แค่เรื่องฝุ่น แต่สะสมเชื้อโรคและส่งผลต่อระบบแอร์ ... (ช่อง: JES EV Service) · ยอดวิว 19 ครั้ง"
+    },
+    {
+      "title": "แอร์รถมีกลิ่นอับ? ลองใช้โฟมล้างแอร์ VISBELLA กับรถจริง #ตีตี้รีวิว #Shorts",
+      "link": "https://www.youtube.com/watch?v=_lOrO7l9Jwo",
+      "snippet": "ดูหัวฉีดและวิธีใช้โฟมล้างแอร์ VISBELLA กับรถจริง ใช้งานตามคำแนะนำบนฉลากครับ พิกัดสินค้า Affiliate: https://s.shopee.co.th/5LDRCAVXfg ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 601 ครั้ง",
+      "publishedAt": "2026-12-25T08:30:33.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · รถใหม่ไทยแลนด์",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "4a8c6dec2c945786",
+      "canonicalUrl": "https://youtube.com/watch?v=_lOrO7l9Jwo",
+      "contentHash": "52f7ecaf43f70e6216e0f2dc",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 15,
+      "matchedCategories": [
+        "AC_CLEANING",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "9a792897601351ac",
+      "relatedCoverage": [],
+      "titleTh": "แอร์รถมีกลิ่นอับ? ลองใช้โฟมล้างแอร์ VISBELLA กับรถจริง #ตีตี้รีวิว #Shorts",
+      "shortSummaryTh": "ดูหัวฉีดและวิธีใช้โฟมล้างแอร์ VISBELLA กับรถจริง ใช้งานตามคำแนะนำบนฉลากครับ พิกัดสินค้า Affiliate: https://s.shopee.co.th/5LDRCAVXfg ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 601 ครั้ง",
+      "classification": "positive",
+      "impactScore": 3,
+      "confidence": 46,
+      "relevanceScore": 59,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING",
+        "POWER_FLOW"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ปัญหากลิ่น/เชื้อราในรถ = ความต้องการบริการหลักของ Air4",
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "high",
+          "deadline": "today"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=_lOrO7l9Jwo",
+      "titleOriginal": "แอร์รถมีกลิ่นอับ? ลองใช้โฟมล้างแอร์ VISBELLA กับรถจริง #ตีตี้รีวิว #Shorts",
+      "originalSnippet": "ดูหัวฉีดและวิธีใช้โฟมล้างแอร์ VISBELLA กับรถจริง ใช้งานตามคำแนะนำบนฉลากครับ พิกัดสินค้า Affiliate: https://s.shopee.co.th/5LDRCAVXfg ... (ช่อง: รถใหม่ไทยแลนด์) · ยอดวิว 601 ครั้ง"
+    },
+    {
+      "title": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFlczJ0Mi13cGp6ZndmOUZxUDNZVXhyZHpTeHBYbGp6c3lGQTMxYUU1czNET1gzR1p3aUZsZXM1YWt5eVZKTnRsWmV3X2tSeXMtTGFsenBrTmN1cXdZOUZqSTV0VkhOVFhaeHY3ajF0bzNfamNFa2lyR2c3MnVkRS0tZXJNOUJyLUFKczZRZ2ZrYlJYd1JNRF9uT2o?oc=5",
+      "snippet": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี Vietnam.vn",
+      "publishedAt": "2026-12-26T13:23:38.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "2609881850d3b5dd",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFlczJ0Mi13cGp6ZndmOUZxUDNZVXhyZHpTeHBYbGp6c3lGQTMxYUU1czNET1gzR1p3aUZsZXM1YWt5eVZKTnRsWmV3X2tSeXMtTGFsenBrTmN1cXdZOUZqSTV0VkhOVFhaeHY3ajF0bzNfamNFa2lyR2c3MnVkRS0tZXJNOUJyLUFKczZRZ2ZrYlJYd1JNRF9uT2o",
+      "contentHash": "a662fd42d9dda9988a79a9c8",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 18,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn",
+      "shortSummaryTh": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี Vietnam.vn",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 53,
+      "relevanceScore": 68,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFlczJ0Mi13cGp6ZndmOUZxUDNZVXhyZHpTeHBYbGp6c3lGQTMxYUU1czNET1gzR1p3aUZsZXM1YWt5eVZKTnRsWmV3X2tSeXMtTGFsenBrTmN1cXdZOUZqSTV0VkhOVFhaeHY3ajF0bzNfamNFa2lyR2c3MnVkRS0tZXJNOUJyLUFKczZRZ2ZrYlJYd1JNRF9uT2o",
+      "titleOriginal": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี - Vietnam.vn",
+      "originalSnippet": "โตโยต้า \"นำชื่อ\" เซลิกา กลับมาใช้ใหม่ ส่งผลให้ยอดขายรถยนต์ในสหรัฐฯ ลดลงเป็นครั้งแรกในรอบสี่ปี Vietnam.vn"
+    },
+    {
+      "title": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ - SiamCar",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnai0yRVpqZHZKTzFTanU2UklQaFVTYTltMEY1UUFKbjljN2d1Q2QtVC1BaUtTcDlTWVJjYkFleHpxMEJOZ05yQnlpQzNILTlpOWZIUVMwOXFXMjdieW93Mw?oc=5",
+      "snippet": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ SiamCar",
+      "publishedAt": "2026-12-28T06:00:02.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "SiamCar",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "eb8f234f94ad876a",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnai0yRVpqZHZKTzFTanU2UklQaFVTYTltMEY1UUFKbjljN2d1Q2QtVC1BaUtTcDlTWVJjYkFleHpxMEJOZ05yQnlpQzNILTlpOWZIUVMwOXFXMjdieW93Mw",
+      "contentHash": "b1893996b02f68db2a3ee4f4",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ - SiamCar",
+      "shortSummaryTh": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ SiamCar",
+      "classification": "positive",
+      "impactScore": 2,
+      "confidence": 53,
+      "relevanceScore": 43,
+      "newsCategory": "AUTO_MARKET",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "positive",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ตลาดรถยนต์เติบโต = ปริมาณรถเข้าศูนย์เพิ่ม"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnai0yRVpqZHZKTzFTanU2UklQaFVTYTltMEY1UUFKbjljN2d1Q2QtVC1BaUtTcDlTWVJjYkFleHpxMEJOZ05yQnlpQzNILTlpOWZIUVMwOXFXMjdieW93Mw",
+      "titleOriginal": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ - SiamCar",
+      "originalSnippet": "ยอดขายรถไฟฟ้าทั่วโลก พ.ย. 2569 ไทยโต 80% ยุโรป จีน สหรัฐฯ SiamCar"
+    },
+    {
+      "title": "ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาท",
+      "link": "https://www.autospinn.com/2026/12/fti-reports-decline-in-11-month-car-exports-154347",
+      "snippet": "ส.อ.ท. รายงานตัวเลขยอดผลิต ยอดขาย ยอดส่งออกเดือนพฤศจิกายน 2569 ระบุไทยส่งออกสินค้าไปตะวันออกลดลง เหตุติดปัญหาช่องแคบฮอร์มุซระหว่างเดือนมี.ค.-พ.ย.ปีนี้ ฉุดมูลค่าส่งออกดิ่ง ส่อเค้าวืด 1 ล้านล้านบาทแน่นอน ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาทสุรพงษ์ ... Read more ...",
+      "publishedAt": null,
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "af6acddab708ad60",
+      "canonicalUrl": "https://autospinn.com/2026/12/fti-reports-decline-in-11-month-car-exports-154347",
+      "contentHash": "c3a862f8f78817f2015efc7b",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาท",
+      "shortSummaryTh": "ส.อ.ท. รายงานตัวเลขยอดผลิต ยอดขาย ยอดส่งออกเดือนพฤศจิกายน 2569 ระบุไทยส่งออกสินค้าไปตะวันออกลดลง เหตุติดปัญหาช่องแคบฮอร์มุซระหว่างเดือนมี.ค.-พ.ย.ปีนี้ ฉุดมูลค่าส่งออกดิ่ง ส่อเค้าวืด 1 ล้านล้านบาทแน่นอน ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาทสุรพงษ์ ... Read…",
+      "classification": "negative",
+      "impactScore": -2,
+      "confidence": 50,
+      "relevanceScore": 43,
+      "newsCategory": "AUTO_MARKET",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "negative",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [
+        "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://autospinn.com/2026/12/fti-reports-decline-in-11-month-car-exports-154347",
+      "titleOriginal": "ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาท",
+      "originalSnippet": "ส.อ.ท. รายงานตัวเลขยอดผลิต ยอดขาย ยอดส่งออกเดือนพฤศจิกายน 2569 ระบุไทยส่งออกสินค้าไปตะวันออกลดลง เหตุติดปัญหาช่องแคบฮอร์มุซระหว่างเดือนมี.ค.-พ.ย.ปีนี้ ฉุดมูลค่าส่งออกดิ่ง ส่อเค้าวืด 1 ล้านล้านบาทแน่นอน ส.อ.ท. เปิดยอดส่งออกรถยนต์ 11 เดือนติดลบ ฉุดมูลค่าส่งออกปีนี้ส่อวืด 1 ล้านล้านบาทสุรพงษ์ ... Read more ..."
+    },
+    {
+      "title": "เครื่องล้างแอร์รถยนต์อัตโนมัติ k-1premium￼",
+      "link": "https://www.youtube.com/watch?v=X0TFOZ68IAw",
+      "snippet": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 80 ครั้ง",
+      "publishedAt": "2026-12-28T00:26:57.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · เครื่องล้างแอร์รถยนต์ K-1PREMIUM",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "d23290c36f509210",
+      "canonicalUrl": "https://youtube.com/watch?v=X0TFOZ68IAw",
+      "contentHash": "fc6407fd9a96425475af4e65",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 25,
+      "matchedCategories": [
+        "AC_CLEANING"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "duplicateGroupId": "caafffc54731f959",
+      "relatedCoverage": [],
+      "titleTh": "เครื่องล้างแอร์รถยนต์อัตโนมัติ k-1premium￼",
+      "shortSummaryTh": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 80 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 1,
+      "confidence": 41,
+      "relevanceScore": 90,
+      "newsCategory": "AC_CLEANING",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "AC_CLEANING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "เกี่ยวข้องกับบริการหลักโดยตรง"
+      ],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=X0TFOZ68IAw",
+      "titleOriginal": "เครื่องล้างแอร์รถยนต์อัตโนมัติ k-1premium￼",
+      "originalSnippet": "(ช่อง: เครื่องล้างแอร์รถยนต์ K-1PREMIUM) · ยอดวิว 80 ครั้ง"
+    },
+    {
+      "title": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% - SiamCar",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13VGlFN0hVa0wzZ2xaeWxZMXdTQmpIeXYxTDE3UXVLYTVlN0QzUkpqLXIzWDVuNXFhRS1rOWNBQnQwM3UyckZENDNIYmpHdUlsWmN3TjBRdHBjM3hVTEhYTg?oc=5",
+      "snippet": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% SiamCar",
+      "publishedAt": "2026-12-27T00:40:13.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "SiamCar",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "6968f52b0331bb26",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13VGlFN0hVa0wzZ2xaeWxZMXdTQmpIeXYxTDE3UXVLYTVlN0QzUkpqLXIzWDVuNXFhRS1rOWNBQnQwM3UyckZENDNIYmpHdUlsWmN3TjBRdHBjM3hVTEhYTg",
+      "contentHash": "e7ecc7159b4de89fd7da1ac0",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 23,
+      "matchedCategories": [
+        "AUTO_MARKET",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota",
+        "Honda",
+        "Tesla",
+        "Ford",
+        "Hyundai"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% - SiamCar",
+      "shortSummaryTh": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% SiamCar",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 83,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "ตลาดรถยนต์เติบโต = ปริมาณรถเข้าศูนย์เพิ่ม"
+      ],
+      "negativeImpacts": [
+        "ตลาดหดตัว = ปริมาณรถเข้าศูนย์ลดลง"
+      ],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13VGlFN0hVa0wzZ2xaeWxZMXdTQmpIeXYxTDE3UXVLYTVlN0QzUkpqLXIzWDVuNXFhRS1rOWNBQnQwM3UyckZENDNIYmpHdUlsWmN3TjBRdHBjM3hVTEhYTg",
+      "titleOriginal": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% - SiamCar",
+      "originalSnippet": "คาดยอดขายรถสหรัฐฯ ปี 2569 GM นำ Toyota 135,000 คัน Hyundai ไล่ Ford Honda โต 5.2% Tesla ลด 10.2% SiamCar"
+    },
+    {
+      "title": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ?oc=5",
+      "snippet": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250",
+      "publishedAt": "2026-12-27T01:13:34.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "CAR250",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "e549ae35522446bb",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ",
+      "contentHash": "c8ab19a63083ce7fb8960e26",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 16,
+      "matchedCategories": [
+        "EV",
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "BMW"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "shortSummaryTh": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 62,
+      "newsCategory": "EV",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tdWxyY0s5SFN1bEo0Q2R6TEl1NlFxRDF5d3lrWjFJUTlhRGJaTzM2V1NwbS1tNlkzbkN0bC1HMnh4bm54c3dWdGNwMXpTbjdqMFY3MGZxVQ",
+      "titleOriginal": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า - CAR250",
+      "originalSnippet": "BMW เรียกคืนรถยนต์ทั่วโลกราว 2 ล้านคัน เสี่ยงไฟไหม้จากมอเตอร์สตาร์ท แม้ดับเครื่องยนต์แล้ว - รถใหม่วันนี้ ข่าวรถยนต์ EV ราคารถยนต์ไฟฟ้า รถยนต์พลังงานไฟฟ้า CAR250"
+    },
+    {
+      "title": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด - Thairath.co.th",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWUxReVVJZU56OGU1TDY2cWVPSk5XRFpEcWM4RGp3cmlUdEZDYXlrWU1RVC1jUkh5VnM1bjF0Rm8xV192RTBaSmxXTkJfREtxUGl2ejd6VzRWSy1tTEE?oc=5",
+      "snippet": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด Thairath.co.th",
+      "publishedAt": "2026-12-27T05:57:50.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Thairath.co.th",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "66a9000c259c50d3",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWUxReVVJZU56OGU1TDY2cWVPSk5XRFpEcWM4RGp3cmlUdEZDYXlrWU1RVC1jUkh5VnM1bjF0Rm8xV192RTBaSmxXTkJfREtxUGl2ejd6VzRWSy1tTEE",
+      "contentHash": "d4cffb2f7789d2f8193e673b",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 11,
+      "matchedCategories": [
+        "OEM_BRANDS"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota",
+        "Honda",
+        "Nissan"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด - Thairath.co.th",
+      "shortSummaryTh": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด Thairath.co.th",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 46,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWUxReVVJZU56OGU1TDY2cWVPSk5XRFpEcWM4RGp3cmlUdEZDYXlrWU1RVC1jUkh5VnM1bjF0Rm8xV192RTBaSmxXTkJfREtxUGl2ejd6VzRWSy1tTEE",
+      "titleOriginal": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด - Thairath.co.th",
+      "originalSnippet": "จับตาเกมใหญ่ค่ายรถญี่ปุ่น ฮอนด้าเล็งถือหุ้นนิสสัน โตโยต้าทาบร่วมพัฒนาไฮบริด Thairath.co.th"
+    },
+    {
+      "title": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3hsb0ZZYnpEUU1SNFZtUUUtVXB0Q3V2cm56WnJGbEpDWXJkVTdUZmpWbkVuN05wdnI5Y2hwOXNsWVczN2V1SVRFdlJ1MUwySG1lRUxVNjNSSUZnM1kwTjA3Z3RDbVBZU245cjJsU3hzZ0o2Q0dRZ2xFY2JqWmowaFE3Ri1zS1YycUFmd2cxZ2l6bVp3bmdhZ0NUU0ktYU90d3pF?oc=5",
+      "snippet": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม Vietnam.vn",
+      "publishedAt": "2026-12-28T00:49:02.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "25d6da5a9fa9ed3c",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3hsb0ZZYnpEUU1SNFZtUUUtVXB0Q3V2cm56WnJGbEpDWXJkVTdUZmpWbkVuN05wdnI5Y2hwOXNsWVczN2V1SVRFdlJ1MUwySG1lRUxVNjNSSUZnM1kwTjA3Z3RDbVBZU245cjJsU3hzZ0o2Q0dRZ2xFY2JqWmowaFE3Ri1zS1YycUFmd2cxZ2l6bVp3bmdhZ0NUU0ktYU90d3pF",
+      "contentHash": "b6941c91222c35d9f5981090",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Mercedes-Benz",
+        "Hyundai"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม - Vietnam.vn",
+      "shortSummaryTh": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 58,
+      "relevanceScore": 43,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3hsb0ZZYnpEUU1SNFZtUUUtVXB0Q3V2cm56WnJGbEpDWXJkVTdUZmpWbkVuN05wdnI5Y2hwOXNsWVczN2V1SVRFdlJ1MUwySG1lRUxVNjNSSUZnM1kwTjA3Z3RDbVBZU245cjJsU3hzZ0o2Q0dRZ2xFY2JqWmowaFE3Ri1zS1YycUFmd2cxZ2l6bVp3bmdhZ0NUU0ktYU90d3pF",
+      "titleOriginal": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม - Vietnam.vn",
+      "originalSnippet": "รถยนต์ Hyundai Genesis รุ่นปี 2011 ซึ่งเคยมีราคาเทียบเท่ากับ Mercedes-Benz ปัจจุบันมีราคาเพียง 299 ล้านดองเวียดนาม Vietnam.vn"
+    },
+    {
+      "title": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZ1eUpRSTR6czhyN0s4SnBTUjNncXRVN0NnQTNFc01penYzWlFSRXh1QmxmSldDQXR5b3VVMG1YMWdIb1hCVWFaXzNYY243bFhwWl91U0Q1R2xIOHgyQU5SVkNaaDBIaW5SNlhZZElaR3pBWUNvY1ByUlEyVzc5S2Y4ckNIRlc0Q3E1ODRFZjMyNFNIeDNR?oc=5",
+      "snippet": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน Vietnam.vn",
+      "publishedAt": "2026-12-28T03:01:41.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "c9a2e561f113dcc4",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZ1eUpRSTR6czhyN0s4SnBTUjNncXRVN0NnQTNFc01penYzWlFSRXh1QmxmSldDQXR5b3VVMG1YMWdIb1hCVWFaXzNYY243bFhwWl91U0Q1R2xIOHgyQU5SVkNaaDBIaW5SNlhZZElaR3pBWUNvY1ByUlEyVzc5S2Y4ckNIRlc0Q3E1ODRFZjMyNFNIeDNR",
+      "contentHash": "f3c81c1ec9cebfed732a0d58",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 10,
+      "matchedCategories": [
+        "EV",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน - Vietnam.vn",
+      "shortSummaryTh": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 48,
+      "relevanceScore": 43,
+      "newsCategory": "EV",
+      "affectedChannels": [],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [
+        "รถ EV ยังต้องล้างแอร์ และเจ้าของ EV ใส่ใจคุณภาพอากาศในห้องโดยสารสูง"
+      ],
+      "negativeImpacts": [
+        "EV ไม่มีหัวฉีดน้ำมัน = ความต้องการ Power Flow ลดลงในระยะยาว"
+      ],
+      "reasoningSummary": [
+        "ข่าว EV: ผลบวกต่อ AC_CLEANING หักลบผลลบต่อ POWER_FLOW → ประเมินผลสุทธิ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "long-term",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZ1eUpRSTR6czhyN0s4SnBTUjNncXRVN0NnQTNFc01penYzWlFSRXh1QmxmSldDQXR5b3VVMG1YMWdIb1hCVWFaXzNYY243bFhwWl91U0Q1R2xIOHgyQU5SVkNaaDBIaW5SNlhZZElaR3pBWUNvY1ByUlEyVzc5S2Y4ckNIRlc0Q3E1ODRFZjMyNFNIeDNR",
+      "titleOriginal": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน - Vietnam.vn",
+      "originalSnippet": "รถยนต์ไฟฟ้า 5 คัน ช่วยขยายขอบเขตการให้บริการของ EREV ในเวียดนามตลอด 3 วันติดต่อกัน Vietnam.vn"
+    },
+    {
+      "title": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzJtNERkTS05djhQSU5RbVVPTGdrVGxtcTE0YklBZEQ2UHkzX05rN0YwVDQ4di1DQllKNjdQODBGaWJ2WkFHSVZNVXpjRmpQb2lHODY2MmRkV2JyZU5VTEM3c1Y1NmNwT051RjlHTlZkdmJEdGdMOW9fLUk1TlVxNUZVY1BTUDNkZ2NQSw?oc=5",
+      "snippet": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 Vietnam.vn",
+      "publishedAt": "2026-12-27T06:47:18.000Z",
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Vietnam.vn",
+      "sourceTier": 2,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": false,
+      "itemKind": "news",
+      "id": "13f13f2258a7c74f",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzJtNERkTS05djhQSU5RbVVPTGdrVGxtcTE0YklBZEQ2UHkzX05rN0YwVDQ4di1DQllKNjdQODBGaWJ2WkFHSVZNVXpjRmpQb2lHODY2MmRkV2JyZU5VTEM3c1Y1NmNwT051RjlHTlZkdmJEdGdMOW9fLUk1TlVxNUZVY1BTUDNkZ2NQSw",
+      "contentHash": "f7b7f08e38660ec08cad6315",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "OEM_BRANDS",
+        "INTERNATIONAL"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [
+        "Toyota"
+      ],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 - Vietnam.vn",
+      "shortSummaryTh": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 Vietnam.vn",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 53,
+      "relevanceScore": 40,
+      "newsCategory": "OEM_BRANDS",
+      "affectedChannels": [
+        "OEM"
+      ],
+      "affectedProducts": [],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "วิเคราะห์ด้วยกฎอัตโนมัติ (ไม่ได้ใช้ AI)"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzJtNERkTS05djhQSU5RbVVPTGdrVGxtcTE0YklBZEQ2UHkzX05rN0YwVDQ4di1DQllKNjdQODBGaWJ2WkFHSVZNVXpjRmpQb2lHODY2MmRkV2JyZU5VTEM3c1Y1NmNwT051RjlHTlZkdmJEdGdMOW9fLUk1TlVxNUZVY1BTUDNkZ2NQSw",
+      "titleOriginal": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 - Vietnam.vn",
+      "originalSnippet": "รถยนต์อเนกประสงค์ทรงไข่รุ่น Toyota Previa จะกลับมาอีกครั้งในปี 2027 Vietnam.vn"
+    },
+    {
+      "title": "ไฟเอ็นจิ้นหาย รถเหยียบพุ่งดีขึ้น เพียงเติมน้ำยาล้างหัวฉีดLibitu #ส่งการช่าง #น้ํายาล้างหัวฉีด",
+      "link": "https://www.youtube.com/watch?v=oE9aIgLvnOw",
+      "snippet": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 6 ครั้ง",
+      "publishedAt": "2026-12-28T06:07:40.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · EN autopart ส่งการช่าง",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "f298502210a90683",
+      "canonicalUrl": "https://youtube.com/watch?v=oE9aIgLvnOw",
+      "contentHash": "6cf2cd344d889597beb77896",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ไฟเอ็นจิ้นหาย รถเหยียบพุ่งดีขึ้น เพียงเติมน้ำยาล้างหัวฉีดLibitu #ส่งการช่าง #น้ํายาล้างหัวฉีด",
+      "shortSummaryTh": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 6 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW",
+        "TRADING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=oE9aIgLvnOw",
+      "titleOriginal": "ไฟเอ็นจิ้นหาย รถเหยียบพุ่งดีขึ้น เพียงเติมน้ำยาล้างหัวฉีดLibitu #ส่งการช่าง #น้ํายาล้างหัวฉีด",
+      "originalSnippet": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 6 ครั้ง"
+    },
+    {
+      "title": "รถกินน้ำมันมากขึ้น เครื่องกระตุก แก้ยังไง? #รถยนต์ #อะไหล่รถยนต์ #หัวฉีด #น้ำยาล้างหัวฉีด",
+      "link": "https://www.youtube.com/watch?v=_h7xN4JFQhE",
+      "snippet": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 84 ครั้ง",
+      "publishedAt": "2026-12-28T06:03:59.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · EN autopart ส่งการช่าง",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "8157ac3e6887d17e",
+      "canonicalUrl": "https://youtube.com/watch?v=_h7xN4JFQhE",
+      "contentHash": "37cbcc5573093a266713578c",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "รถกินน้ำมันมากขึ้น เครื่องกระตุก แก้ยังไง? #รถยนต์ #อะไหล่รถยนต์ #หัวฉีด #น้ำยาล้างหัวฉีด",
+      "shortSummaryTh": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 84 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW",
+        "TRADING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=_h7xN4JFQhE",
+      "titleOriginal": "รถกินน้ำมันมากขึ้น เครื่องกระตุก แก้ยังไง? #รถยนต์ #อะไหล่รถยนต์ #หัวฉีด #น้ำยาล้างหัวฉีด",
+      "originalSnippet": "(ช่อง: EN autopart ส่งการช่าง) · ยอดวิว 84 ครั้ง"
+    },
+    {
+      "title": "น้ำยาล้างหัวฉีดแบบเทใส่ถัง ช่วยได้จริงไหม",
+      "link": "https://www.youtube.com/watch?v=-VXTp0TNtFo",
+      "snippet": "น้ำยาล้างหัวฉีดขวดเดียว เทแล้วแรงเหมือนใหม่ จริงไหม? ช่วยได้บ้าง แต่ไม่ใช่ยาวิเศษ และรถดีเซลห้ามใช้สลับกับของเบนซิน #รอบรู้เรื่องรถ ... (ช่อง: รอบรู้เรื่องรถ) · ยอดวิว 157 ครั้ง",
+      "publishedAt": "2026-12-27T10:30:42.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · รอบรู้เรื่องรถ",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "11a14d41e8ab6d03",
+      "canonicalUrl": "https://youtube.com/watch?v=-VXTp0TNtFo",
+      "contentHash": "1da9fabdacecc06394c701f7",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "น้ำยาล้างหัวฉีดแบบเทใส่ถัง ช่วยได้จริงไหม",
+      "shortSummaryTh": "น้ำยาล้างหัวฉีดขวดเดียว เทแล้วแรงเหมือนใหม่ จริงไหม? ช่วยได้บ้าง แต่ไม่ใช่ยาวิเศษ และรถดีเซลห้ามใช้สลับกับของเบนซิน #รอบรู้เรื่องรถ ... (ช่อง: รอบรู้เรื่องรถ) · ยอดวิว 157 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW",
+        "TRADING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=-VXTp0TNtFo",
+      "titleOriginal": "น้ำยาล้างหัวฉีดแบบเทใส่ถัง ช่วยได้จริงไหม",
+      "originalSnippet": "น้ำยาล้างหัวฉีดขวดเดียว เทแล้วแรงเหมือนใหม่ จริงไหม? ช่วยได้บ้าง แต่ไม่ใช่ยาวิเศษ และรถดีเซลห้ามใช้สลับกับของเบนซิน #รอบรู้เรื่องรถ ... (ช่อง: รอบรู้เรื่องรถ) · ยอดวิว 157 ครั้ง"
+    },
+    {
+      "title": "หัวเชื้อน้ำมัน / ล้างหัวฉีด จำเป็นมั้ย! 🧴",
+      "link": "https://www.youtube.com/watch?v=UFcpYmL1-AM",
+      "snippet": "(ช่อง: กูรู้รถ) · ยอดวิว 1,140 ครั้ง",
+      "publishedAt": "2026-12-27T01:35:46.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · กูรู้รถ",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "688e9701d96b969e",
+      "canonicalUrl": "https://youtube.com/watch?v=UFcpYmL1-AM",
+      "contentHash": "72292abcdaec83cb90a3fcc7",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "หัวเชื้อน้ำมัน / ล้างหัวฉีด จำเป็นมั้ย! 🧴",
+      "shortSummaryTh": "(ช่อง: กูรู้รถ) · ยอดวิว 1,140 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=UFcpYmL1-AM",
+      "titleOriginal": "หัวเชื้อน้ำมัน / ล้างหัวฉีด จำเป็นมั้ย! 🧴",
+      "originalSnippet": "(ช่อง: กูรู้รถ) · ยอดวิว 1,140 ครั้ง"
+    },
+    {
+      "title": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น! ผ่าโครงสร้าง 3D Bluetec Boost ล้างหัวฉีด PEA #Shorts",
+      "link": "https://www.youtube.com/watch?v=F0plcli2gmo",
+      "snippet": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น กินน้ำมันกว่าเดิม เพราะคราบเขม่าอุดตันหัวฉีดครับ พามาดูการทำงาน 3D ของ Bluetec Boost สารสกัด ... (ช่อง: @SuthepDanHaiPang) · ยอดวิว 47 ครั้ง",
+      "publishedAt": "2026-12-27T01:00:29.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · @SuthepDanHaiPang",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "3e11b7fee9e313c9",
+      "canonicalUrl": "https://youtube.com/watch?v=F0plcli2gmo",
+      "contentHash": "e9c15dbc2a09d34ee858d7bd",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น! ผ่าโครงสร้าง 3D Bluetec Boost ล้างหัวฉีด PEA #Shorts",
+      "shortSummaryTh": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น กินน้ำมันกว่าเดิม เพราะคราบเขม่าอุดตันหัวฉีดครับ พามาดูการทำงาน 3D ของ Bluetec Boost สารสกัด ... (ช่อง: @SuthepDanHaiPang) · ยอดวิว 47 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 46,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=F0plcli2gmo",
+      "titleOriginal": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น! ผ่าโครงสร้าง 3D Bluetec Boost ล้างหัวฉีด PEA #Shorts",
+      "originalSnippet": "ขับรถเดินทางปีใหม่แล้วอืด เร่งแซงไม่ขึ้น กินน้ำมันกว่าเดิม เพราะคราบเขม่าอุดตันหัวฉีดครับ พามาดูการทำงาน 3D ของ Bluetec Boost สารสกัด ... (ช่อง: @SuthepDanHaiPang) · ยอดวิว 47 ครั้ง"
+    },
+    {
+      "title": "น้ำยาล้างหัวฉีดมันช่วยให้รถแรงขึ้นช่วยให้ประหยัดน้ำมันขึ้นจริงไหม #ล้างหัวฉีด",
+      "link": "https://www.youtube.com/watch?v=h1pl0PMUukg",
+      "snippet": "(ช่อง: Ride2me | ขี่รถเล่น) · ยอดวิว 1,657 ครั้ง",
+      "publishedAt": "2026-12-26T05:00:27.000Z",
+      "sourceId": "youtube",
+      "sourceName": "YouTube · Ride2me | ขี่รถเล่น",
+      "sourceTier": 3,
+      "sourceCountry": "TH",
+      "language": "th",
+      "unverified": true,
+      "itemKind": "social",
+      "id": "ba0a121639537d72",
+      "canonicalUrl": "https://youtube.com/watch?v=h1pl0PMUukg",
+      "contentHash": "0d1301f39fcda3a17c3a32bf",
+      "collectedAt": "2026-12-28T07:41:21.456Z",
+      "isPressRelease": false,
+      "isSponsored": false,
+      "prefilterScore": 9,
+      "matchedCategories": [
+        "INJECTOR"
+      ],
+      "matchedCompetitors": [],
+      "matchedBrands": [],
+      "hasAutomotiveContext": true,
+      "relatedCoverage": [],
+      "titleTh": "น้ำยาล้างหัวฉีดมันช่วยให้รถแรงขึ้นช่วยให้ประหยัดน้ำมันขึ้นจริงไหม #ล้างหัวฉีด",
+      "shortSummaryTh": "(ช่อง: Ride2me | ขี่รถเล่น) · ยอดวิว 1,657 ครั้ง",
+      "classification": "neutral",
+      "impactScore": 0,
+      "confidence": 41,
+      "relevanceScore": 40,
+      "newsCategory": "INJECTOR",
+      "affectedChannels": [],
+      "affectedProducts": [
+        "POWER_FLOW",
+        "TRADING"
+      ],
+      "affectedCountries": [
+        "TH"
+      ],
+      "affectedCompetitors": [],
+      "okrImpact": {
+        "O1": "neutral",
+        "O2": "neutral"
+      },
+      "positiveImpacts": [],
+      "negativeImpacts": [],
+      "reasoningSummary": [
+        "แหล่งข่าว Tier 3 — ข้อมูลยังต้องตรวจสอบ"
+      ],
+      "businessInterpretation": "วิเคราะห์โดยระบบกฎอัตโนมัติ (Rule-based) เนื่องจากไม่สามารถเรียกใช้ AI ได้ — ควรให้ผู้เชี่ยวชาญตรวจสอบก่อนตัดสินใจ",
+      "recommendedActions": [
+        {
+          "action": "ตรวจสอบรายละเอียดข่าวต้นฉบับและประเมินผลกระทบเชิงลึก",
+          "owner": "Business Intelligence",
+          "priority": "medium",
+          "deadline": "monitor"
+        }
+      ],
+      "timeHorizon": "1-3 months",
+      "analyzedBy": "fallback",
+      "sourceUrl": "https://youtube.com/watch?v=h1pl0PMUukg",
+      "titleOriginal": "น้ำยาล้างหัวฉีดมันช่วยให้รถแรงขึ้นช่วยให้ประหยัดน้ำมันขึ้นจริงไหม #ล้างหัวฉีด",
+      "originalSnippet": "(ช่อง: Ride2me | ขี่รถเล่น) · ยอดวิว 1,657 ครั้ง"
+    }
+  ],
+  "sourceHealth": [
+    {
+      "sourceId": "pcd-air4thai",
+      "sourceName": "กรมควบคุมมลพิษ (คุณภาพอากาศ)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "fetch failed"
+    },
+    {
+      "sourceId": "prachachat",
+      "sourceName": "ประชาชาติธุรกิจ",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2707
+    },
+    {
+      "sourceId": "headlightmag",
+      "sourceName": "HeadLightMag",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 3182
+    },
+    {
+      "sourceId": "autolifethailand",
+      "sourceName": "AutoLife Thailand",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "fetch failed"
+    },
+    {
+      "sourceId": "autospinn",
+      "sourceName": "Autospinn",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1466
+    },
+    {
+      "sourceId": "khaosod",
+      "sourceName": "ข่าวสด",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1293
+    },
+    {
+      "sourceId": "matichon",
+      "sourceName": "มติชน",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1303
+    },
+    {
+      "sourceId": "bangkokpost-business",
+      "sourceName": "Bangkok Post — Business",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 4245
+    },
+    {
+      "sourceId": "automotive-news",
+      "sourceName": "Automotive News",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1752
+    },
+    {
+      "sourceId": "tire-business",
+      "sourceName": "Tire Business (Workshop / Aftermarket)",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1988
+    },
+    {
+      "sourceId": "just-auto",
+      "sourceName": "Just Auto",
+      "ok": true,
+      "itemCount": 10,
+      "durationMs": 1237
+    },
+    {
+      "sourceId": "insideevs",
+      "sourceName": "InsideEVs",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1219
+    },
+    {
+      "sourceId": "electrek",
+      "sourceName": "Electrek",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1267
+    },
+    {
+      "sourceId": "motor1",
+      "sourceName": "Motor1",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1222
+    },
+    {
+      "sourceId": "carscoops",
+      "sourceName": "Carscoops",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1272
+    },
+    {
+      "sourceId": "paultan",
+      "sourceName": "Paul Tan's Automotive News (MY/ASEAN)",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1316
+    },
+    {
+      "sourceId": "vnexpress-intl",
+      "sourceName": "VnExpress International",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 2231
+    },
+    {
+      "sourceId": "nikkei-asia",
+      "sourceName": "Nikkei Asia",
+      "ok": true,
+      "itemCount": 20,
+      "durationMs": 1234
+    },
+    {
+      "sourceId": "google-news:th-TH",
+      "sourceName": "Google News (th-TH)",
+      "ok": true,
+      "itemCount": 147,
+      "durationMs": 15945
+    },
+    {
+      "sourceId": "google-news:en-TH",
+      "sourceName": "Google News (en-TH)",
+      "ok": true,
+      "itemCount": 76,
+      "durationMs": 19496
+    },
+    {
+      "sourceId": "google-news:en-SG",
+      "sourceName": "Google News (en-SG)",
+      "ok": true,
+      "itemCount": 72,
+      "durationMs": 18047
+    },
+    {
+      "sourceId": "google-news:en-PH",
+      "sourceName": "Google News (en-PH)",
+      "ok": true,
+      "itemCount": 75,
+      "durationMs": 16777
+    },
+    {
+      "sourceId": "google-news:en-US",
+      "sourceName": "Google News (en-US)",
+      "ok": true,
+      "itemCount": 76,
+      "durationMs": 16764
+    },
+    {
+      "sourceId": "pantip",
+      "sourceName": "Pantip (ห้องรถยนต์)",
+      "ok": true,
+      "itemCount": 195,
+      "durationMs": 17008
+    },
+    {
+      "sourceId": "facebook-owned",
+      "sourceName": "Facebook (เพจที่บริษัทดูแล)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 1,
+      "error": "ยังไม่ได้ตั้งค่า FACEBOOK_PAGE_TOKEN — robots.txt ของ Facebook ห้าม crawl จึงต้องใช้ Graph API เท่านั้น (เข้าถึงได้เฉพาะเพจที่บริษัทดูแล)",
+      "configured": false
+    },
+    {
+      "sourceId": "tiktok",
+      "sourceName": "TikTok (แฮชแท็กที่ติดตาม)",
+      "ok": false,
+      "itemCount": 0,
+      "durationMs": 0,
+      "error": "ยังไม่ได้ตั้งค่า TIKTOK_ACCESS_TOKEN — เนื้อหา TikTok ถูก render ด้วย JS และ ToS จำกัดการ scrape จึงต้องใช้ Display API เท่านั้น",
+      "configured": false
+    },
+    {
+      "sourceId": "youtube",
+      "sourceName": "YouTube (คำค้นที่ติดตาม)",
+      "ok": true,
+      "itemCount": 32,
+      "durationMs": 6079,
+      "configured": true
+    },
+    {
+      "sourceId": "weather-signal",
+      "sourceName": "Open-Meteo (พยากรณ์อากาศ / คุณภาพอากาศ)",
+      "ok": true,
+      "itemCount": 1,
+      "durationMs": 2611
+    }
+  ],
+  "errors": [
+    "[feed:pcd-air4thai] fetch failed",
+    "[feed:autolifethailand] fetch failed",
+    "[ai:classify:62b3f0b4a8ca12b3] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFVrc8E2bJ73Qfa14Q\"}",
+    "[ai:classify:d23290c36f509210] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFXgVWPkp1QrKrDJhL\"}",
+    "[ai:classify:907ef5c2434e1440] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFZNSfHRcfo94BUkmv\"}",
+    "[ai:classify:4a8c6dec2c945786] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFb97JeEZ6Te5MuBVG\"}",
+    "[ai:classify:25d6da5a9fa9ed3c] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFcp4gMAd6FVtLfGfz\"}",
+    "[ai:classify:eb8f234f94ad876a] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFeayWtR1omK8CiX3E\"}",
+    "[ai:classify:c9a2e561f113dcc4] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFgGgKJAReaWLrKg93\"}",
+    "[ai:classify:13f13f2258a7c74f] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFi36HqJcn8WzqTGhw\"}",
+    "[ai:classify:f298502210a90683] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFjj3ByDEUbBfuhVbx\"}",
+    "[ai:classify:8157ac3e6887d17e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFmUxPV148XWT52eHF\"}",
+    "[ai:classify:11a14d41e8ab6d03] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFoLaLP6W6aCA7BY5f\"}",
+    "[ai:classify:688e9701d96b969e] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFq6ViSAvY7p7rLWA8\"}",
+    "[ai:classify:3e11b7fee9e313c9] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFroC6aBFE9jPdLNNe\"}",
+    "[ai:classify:ba0a121639537d72] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFtV9JgVkeq7vRro95\"}",
+    "[ai:daily] 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiTkFv9MK51JqhDKVtfzK\"}"
+  ],
+  "ai": {
+    "enabled": true,
+    "model": "claude-haiku-4-5-20251001",
+    "itemsAnalyzedByAi": 0,
+    "itemsAnalyzedByFallback": 19,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  }
+}
